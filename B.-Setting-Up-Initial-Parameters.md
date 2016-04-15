@@ -1,8 +1,6 @@
-In order to change the initial configuration of the simulation, you can click in `Simulation -> Parameters`, and adjust the parameters.
+In order to change the initial configuration of the simulation, you can click in `Simulation -> Parameters`, and adjust the parameters that are explained below the image:
 
 ![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Parameters.png)
-
-Following is a description of each of this parameters and tool tip text area available by placing the mouse on top of the elements of the screen.
 
 * **Model:** The selector allows you to select the basic model implementation that will be used in the simulation.There are 4 models available:
 
@@ -12,14 +10,12 @@ Following is a description of each of this parameters and tool tip text area ava
 
 ![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Table.png)
 
+* **Iterations**: An iteration has passed when all agents have had on average on opportunity of interaction. First, it is on average, because the agent that initiates the possible interaction is picked randomly, so not necessarily all agents will be participating each turn. Second, it is just an opportunity because the interaction might not happen because of several reasons, e.g. the agents were not very similar so the homophily rule avoided the interaction, or simply there was a selection error.
 
+* **Speed**: This is the number of iterations that occur between **checkpoints**; *lower values causes the simulation to end later, but (and because) updates the simulation more often*. Several important things happens during **checkpoints**: (1) results are calculated from the current state of the simulation, (2) the current response variables are sent to the results files, (3) *the interface is updated with the current results*, and (4) the simulation checks for current queued events and execute them, if any. It is called **speed** because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized properly in the interface. 
 
+* ** Buffer Size**: It controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but the waiting times to check intermidiate results in files slower. Sometimes, it is an important parameter when it comes to the batch mode.
 
-- REPETIONS: # of times the configuration is repeated, for statistical analysis
-- TYPE: The implementation. Possible values: [AXELROD|FLACHE_EXPERIMENT[1-3]|ULLOA[1-10|1B|1C]
-- ITERATIONS: # of desired checkpoints
-- CHECKPOINT: # of clicks (real iterations) before we collect some data. In each click COLS * ROWS randomly selected agents interact.  
-- BUFFERED_SIZE: the size of the buffers. Bigger is better to avoid I/O outputs
 - ROWS: # of rows of the world
 - COLS:  # of columns of the world
 - FEATURES: # of characteristics of the culture. Each feature represents a possible dimension of the culture, e.g. music
