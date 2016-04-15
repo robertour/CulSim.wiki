@@ -10,33 +10,43 @@ In order to change the initial configuration of the simulation, you can click in
 
 ![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Table.png)
 
-* **Iterations**: An iteration has passed when all agents have had on average on opportunity of interaction. First, it is on average, because the agent that initiates the possible interaction is picked randomly, so not necessarily all agents will be participating each turn. Second, it is just an opportunity because the interaction might not happen because of several reasons, e.g. the agents were not very similar so the homophily rule avoided the interaction, or simply there was a selection error.
+* **Controls:**
 
-* **Speed**: This is the number of iterations that occur between **checkpoints**; *lower values causes the simulation to end later, but (and because) updates the simulation more often*. Several important things happens during **checkpoints**: (1) results are calculated from the current state of the simulation, (2) the current response variables are sent to the results files, (3) *the interface is updated with the current results*, and (4) the simulation checks for current queued events and execute them, if any. It is called **speed** because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized properly in the interface. 
+ * **Random initialization**: When selected, the initial traits of the agents cultural vectors are initialized randomly with a uniform distribution. When not selected, the initial state of the simulation consiste of all agents belong to the same institution, and all cultural vectors containly exactly the same trait (i.e. belonging to the same culture). This provides an interesting baseline to compare the effects of events. 
 
-* **Buffer Size**: It controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but the waiting times to check intermidiate results in files slower. Sometimes, it is an important parameter when it comes to the batch mode.
+ * **Iterations**: An iteration has passed when all agents have had on average on opportunity of interaction. First, it is on average, because the agent that initiates the possible interaction is picked randomly, so not necessarily all agents will be participating each turn. Second, it is just an opportunity because the interaction might not happen because of several reasons, e.g. the agents were not very similar so the homophily rule avoided the interaction, or simply there was a selection error.
 
-* **Rows**: Number of rows that the world grid contains
+ * **Speed**: This is the number of iterations that occur between **checkpoints**; *lower values causes the simulation to end later, but (and because) updates the simulation more often*. Several important things happens during **checkpoints**: (1) results are calculated from the current state of the simulation, (2) the current response variables are sent to the results files, (3) *the interface is updated with the current results*, and (4) the simulation checks for current queued events and execute them, if any. It is called **speed** because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized properly in the interface. 
 
-* **Cols**: Number of columns of the world grid contains
+ * **Buffer Size**: It controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but the waiting times to check intermidiate results in files slower. Sometimes, it is an important parameter when it comes to the batch mode.
 
-* **Radius**: 
+* **World**: this parameters affect the informational space (vectors size) of the model. This traits cannot be modified after the intitialization (See Configuring Events)
 
-* **Features**: The size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
+ * **Rows**: Number of rows that the world grid contains
 
-* **Traits**: The number of possible values that can be store in a feature. Each trait represent a possible cultural item for the feature, e.g. rock
+ * **Cols**: Number of columns of the world grid contains
 
-* **Mutation**: The probability of a random trait change in the agent's cultural vector after an interaction
+ * **Radius**: 
 
-* **Selection Error**: The probability of making a judgement mistake in the selection of the agent with which the interaction will happen.
+ * **Features**: The size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
 
-* **Influence**:  It reffers to the importance that is given to the institutional influence. More precisely, it is the alpha showed in the above table for the institutional model. The alpha is multiplied by the similarity with the institution, and a beta (1 - alpha) to the homophily. The resulting probability determines whether the interaction (an agent accepting other agent's trait) is succesful.
+ * **Traits**: The number of possible values that can be store in a feature. Each trait represent a possible cultural item for the feature, e.g. rock
 
-* **Loyalty**: It reffers to the likehood of an agent staying or changing their institution after a succesful interaction between agents. More precisely, it is the alpha prime showed in the above table for the agent's loyalty. The alpha prime is multiplied by a value that depends on the similarity with the institution, an a beta (1 - alpha) to the similarity with the neighbor's institution. The resulting probability determines whether and agent changes its institution towards its interacting neighbor.
+* **Noise**: Sources of perturbation inside the simulation
 
-* **Democracy:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait according to a referendum in which agents support to change a trait that would help them to be more similar to their institution. The most voted trait is changed in the institution.
+ * **Mutation**: The probability of a random trait change in the agent's cultural vector after an interaction
 
-* **Propaganda:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
+ * **Selection Error**: The probability of making a judgement mistake in the selection of the agent with which the interaction will happen.
+
+* **Institution**: This parameters controls the ways the institution influence the agents
+
+ * **Influence**:  It reffers to the importance that is given to the institutional influence. More precisely, it is the alpha showed in the above table for the institutional model. The alpha is multiplied by the similarity with the institution, and a beta (1 - alpha) to the homophily. The resulting probability determines whether the interaction (an agent accepting other agent's trait) is succesful.
+
+ * **Loyalty**: It reffers to the likehood of an agent staying or changing their institution after a succesful interaction between agents. More precisely, it is the alpha prime showed in the above table for the agent's loyalty. The alpha prime is multiplied by a value that depends on the similarity with the institution, an a beta (1 - alpha) to the similarity with the neighbor's institution. The resulting probability determines whether and agent changes its institution towards its interacting neighbor.
+
+ * **Democracy:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait according to a referendum in which agents support to change a trait that would help them to be more similar to their institution. The most voted trait is changed in the institution.
+
+ * **Propaganda:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
 
 
 
