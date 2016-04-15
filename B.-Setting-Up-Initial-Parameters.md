@@ -50,11 +50,17 @@ In order to change the initial configuration of the simulation, you can click in
 
  * **Loyalty**: It reffers to the likehood of an agent staying or changing their institution after a succesful interaction between agents. More precisely, it is the alpha prime showed in the above table for the agent's loyalty. The alpha prime is multiplied by a value that depends on the similarity with the institution, an a beta (1 - alpha) to the similarity with the neighbor's institution. The resulting probability determines whether and agent changes its institution towards its interacting neighbor.
 
- * **Democracy:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait according to a referendum in which agents support to change a trait that would help them to be more similar to their institution. The most voted trait is changed in the institution.
+ * **Democracy:** The inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait according to a referendum in which agents support to change a trait that would help them to be more similar to their institution. The most voted trait is changed in the institution.
 
- * **Propaganda:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
+ * **Propaganda:** The inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
 
+* ** Load and save configurations**: This section at the bottom of the dialog is helpful to load interesting configurations, some that are similar to experiments executed previously in literature, and others that the user can save.
 
+ * **Load Preset**: These configurations resemble experiments that have been used in previous literature.
+
+ * **Save**: The user can save her own configurations. Saving configuration is important in order to run simulations in batch mode (see Batch Mode)
+
+ * **Save**: A user can load a previously saved configuration. 
 
 
 
