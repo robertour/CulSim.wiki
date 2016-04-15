@@ -14,18 +14,32 @@ In order to change the initial configuration of the simulation, you can click in
 
 * **Speed**: This is the number of iterations that occur between **checkpoints**; *lower values causes the simulation to end later, but (and because) updates the simulation more often*. Several important things happens during **checkpoints**: (1) results are calculated from the current state of the simulation, (2) the current response variables are sent to the results files, (3) *the interface is updated with the current results*, and (4) the simulation checks for current queued events and execute them, if any. It is called **speed** because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized properly in the interface. 
 
-* ** Buffer Size**: It controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but the waiting times to check intermidiate results in files slower. Sometimes, it is an important parameter when it comes to the batch mode.
+* **Buffer Size**: It controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but the waiting times to check intermidiate results in files slower. Sometimes, it is an important parameter when it comes to the batch mode.
 
-- ROWS: # of rows of the world
-- COLS:  # of columns of the world
-- FEATURES: # of characteristics of the culture. Each feature represents a possible dimension of the culture, e.g. music
-- TRAITS: # of possible values of the culture. Each trait represent a possible value for a feature, e.g. rock
-- **ALPHA:**  institutional influence, if applies
-- **ALPHA_PRIME:** agent loyalty, if applies
-- **FREQ_PROC:** inverse frequency of an institutional process (either propaganda or democracy)
-- **FREQ_PROC2:** inverse frequency of a propaganda process that applies just when democracy is presence (EXPERIMENT F).
-- MUTATION: probability of a random change in the agent's vector after an interaction
-- SELECTION_ERROR: probability of making a mistake in the selection of the agent with which the interaction will be performed
+* **Rows**: Number of rows that the world grid contains
+
+* **Cols**: Number of columns of the world grid contains
+
+* **Radius**: 
+
+* **Features**: The size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
+
+* **Traits**: The number of possible values that can be store in a feature. Each trait represent a possible cultural item for the feature, e.g. rock
+
+* **Mutation**: The probability of a random trait change in the agent's cultural vector after an interaction
+
+* **Selection Error**: The probability of making a judgement mistake in the selection of the agent with which the interaction will happen.
+
+* **Influence**:  It reffers to the importance that is given to the institutional influence. More precisely, it is the alpha showed in the above table for the institutional model. The alpha is multiplied by the similarity with the institution, and a beta (1 - alpha) to the homophily. The resulting probability determines whether the interaction (an agent accepting other agent's trait) is succesful.
+
+* **Loyalty**: It reffers to the likehood of an agent staying or changing their institution after a succesful interaction between agents. More precisely, it is the alpha prime showed in the above table for the agent's loyalty. The alpha prime is multiplied by a value that depends on the similarity with the institution, an a beta (1 - alpha) to the similarity with the neighbor's institution. The resulting probability determines whether and agent changes its institution towards its interacting neighbor.
+
+* **Democracy:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait according to a referendum in which agents support to change a trait that would help them to be more similar to their institution. The most voted trait is changed in the institution.
+
+* **Propaganda:** The inverse frequency ((called period)[https://en.wikipedia.org/wiki/Frequency]) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
+
+
+
 
 
 
