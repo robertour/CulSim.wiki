@@ -15,3 +15,21 @@ Following is a description of each of this parameters and tool tip text area ava
 
 
 
+- REPETIONS: # of times the configuration is repeated, for statistical analysis
+- TYPE: The implementation. Possible values: [AXELROD|FLACHE_EXPERIMENT[1-3]|ULLOA[1-10|1B|1C]
+- ITERATIONS: # of desired checkpoints
+- CHECKPOINT: # of clicks (real iterations) before we collect some data. In each click COLS * ROWS randomly selected agents interact.  
+- BUFFERED_SIZE: the size of the buffers. Bigger is better to avoid I/O outputs
+- ROWS: # of rows of the world
+- COLS:  # of columns of the world
+- FEATURES: # of characteristics of the culture. Each feature represents a possible dimension of the culture, e.g. music
+- TRAITS: # of possible values of the culture. Each trait represent a possible value for a feature, e.g. rock
+- **ALPHA:**  institutional influence, if applies
+- **ALPHA_PRIME:** agent loyalty, if applies
+- **FREQ_PROC:** inverse frequency of an institutional process (either propaganda or democracy)
+- **FREQ_PROC2:** inverse frequency of a propaganda process that applies just when democracy is presence (EXPERIMENT F).
+- MUTATION: probability of a random change in the agent's vector after an interaction
+- SELECTION_ERROR: probability of making a mistake in the selection of the agent with which the interaction will be performed
+
+
+
