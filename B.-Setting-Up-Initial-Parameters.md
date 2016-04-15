@@ -6,7 +6,11 @@ In order to change the initial configuration of the simulation, you can click in
 
   * *Homophily (Axelrod, 1997) including mutation and selection error - Experiment 1, Flache(2011):* This implementation is based on (Axelrod, 1997) where homophily, the principle that "like attracts like", is used to decide which agent can influence another. This model also includes two noise sources: mutation, where individual traits can change randomly (Klemm, 2003), and selection error, where individual can make a judgment error regarding the homophily of its neighbors (Flache, 2011). This model is equivalent to the model used in Experiment 1 of Flache (2011).
 
-  * *Institutions including homophily Axelrod (1997) - Ulloa(2016):* This implementation is based on the previous; it cointains homophily, mutation and selection error, but also it introduces institutions. An institution can influence the agents that belong to it by making them keep the traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) introduces all the rules that this model includes.
+  * *Multilateral social influence without homophily - Experiment 2, Flache(2011)*: This implementation is based on the experiment 2 (Multilateral Social influence without homophily) of Flache (2011), in which multilateral social influence (i.e. the interactions between agents happen between many agents) instead of dyadic is used. This implementation don't consider homophily, however mutation and selection error are part of the implemenation
+
+  * *Multilateral social influence with homophily - Experiment 3, Flache(2011)*: This implementation is based on the experiment 3 (Multilateral Social influence with homophily) of Flache (2011). It is equivalent to the previous except that this one includes homophily.
+
+  * *Institutions including homophily Axelrod (1997) - Ulloa(2016)*: This implementation is based on the first; it cointains homophily, mutation and selection error, but also it introduces institutions. An institution can influence the agents that belong to it by making them keep the traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) introduces all the rules that this model includes.
 
 ![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Table.png)
 
@@ -26,7 +30,9 @@ In order to change the initial configuration of the simulation, you can click in
 
  * **Cols**: Number of columns of the world grid contains
 
- * **Radius**: 
+ * **Radius**: The radius of the (Von Neumann neighborhood)[https://en.wikipedia.org/wiki/Von_Neumann_neighborhood] also known as the Manhattan distance. For example, the image below shows a Von Neumann neighborhood of radius 6.
+
+![Von Neumann neighborhood](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0153334.g001)
 
  * **Features**: The size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
 
