@@ -11,7 +11,7 @@
 
  3. Save the current state of the simulation by clicking on the Save State Button ![Save State](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png). From now on, you can resume the simulation from this state. You can also save this state as a file by clicking on `File -> Save Simulation State` and, of course, recover it (`File -> Load Simulation State`).
 
- 4. The initial configuration of the simulation can be modified in `Simulation -> Parameters` (See Setting Up Initial Parameters for more details)
+ 4. The initial configuration of the simulation can be modified in `Simulation -> Parameters` (See [Setting Up Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Setting-Up-Initial-Parameters) for more details)
 
 ### Execute events in the simulation:
 
