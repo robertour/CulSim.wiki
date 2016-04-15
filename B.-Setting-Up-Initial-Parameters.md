@@ -60,7 +60,7 @@ In order to change the initial configuration of the simulation, you can click in
 
  * **Save**: The user can save her own configurations. Saving configuration is important in order to run simulations in batch mode (see Batch Mode)
 
- * **Save**: A user can load a previously saved configuration. 
+ * **Load**: A user can load a previously saved configuration. 
 
 
 
