@@ -36,9 +36,9 @@ The configuration of each event appears in blue letters in each Event Panel.
 
 [Event Panel]()
 
-This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png). 
+This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
 
-[Event Distributions]()
+[Event Distribution Panel]()
 
 Changing the configuration for an event consist (except for **Parameter Change Event**) in adjusting the distribution in which the event is allocated in the grid. In general, the distribution will indicate which agents or institutions are affected by the event. There are four types of distribution implemented, the first two are probabilistic and the last two are deterministic.
 
