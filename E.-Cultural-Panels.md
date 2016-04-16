@@ -10,6 +10,6 @@ The cultural panels show the progression of the cultures as the simulation advan
 
 * **Existent Institutions**: This panel just show the location (and not the color) of the existent institutions. It is useful in cases in which one culture is very dark or almost black which is the background of the **Institutions** panel, and therefore, it might not be possible to visualize the representation. The **Existent Institutions** make it easy to detect those institutions.
 
-One last text panel reports on important ocurrences in the simulation, e.g. initializations, errors, final states. 
+The text panel below the cultural panels report on important ocurrences in the simulation, e.g. initializations, errors, final states, etc.
 
 ![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-Output.png)
