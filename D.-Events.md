@@ -2,7 +2,7 @@
 
 The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See *Institutions including homophily Axelrod (1997) - Ulloa(2016)* in [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**.
 
-![Event Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/EventsEventPanels.png)
+![Event Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventPanels.png)
 
 An event depend on a distribution that will select which agents or institutions in the grids will be affected (except for the **Parameter Change Event** that affects parameters of the simulation). The events can be configured with the Configure Button ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png) of each Event Panel (See Configure Events).  For now, it is easier if you just assume a uniform distribution of the event accross institutions or events. There are six event panels in total, although the first three panels group two similar types of events each.
 
@@ -34,11 +34,11 @@ An event depend on a distribution that will select which agents or institutions 
 
 The configuration of each event appears in blue letters in each Event Panel. 
 
-![Event Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/EventsEventPanel.png)
+![Event Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventPanel.png)
 
 This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
 
-![Event Distribution Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-DistributionPanel)
+![Event Distribution Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-DistributionPanel.png)
 
 Changing the configuration for an event consist (except for **Parameter Change Event**) in adjusting the distribution in which the event is allocated in the grid. In general, the distribution will indicate which agents or institutions are affected by the event. There are four types of distribution implemented, the first two are probabilistic and the last two are deterministic.
 
