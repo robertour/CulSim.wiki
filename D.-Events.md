@@ -1,6 +1,6 @@
 ### Single Events
 
-The Event Panels control the events that can executed inside the simulation.
+The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. Obviously, it makes only sense to use the events that are applied to institutions to models that includes institutions: *Institutions including homophily Axelrod (1997) - Ulloa(2016)* (See [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**.
 
 ![Event Panels]()
 
@@ -59,6 +59,10 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
 You can create combination of events with the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/list-add.png). The events are added in the Event Set:
 
+![Event Set]()
 
-The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. For example, this would be useful to simulate an invasion occuring on two different locations of the grid.
- 
+The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid.
+
+The composed events can be saved or loaded to files with the ![Save Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-save.png) and ![Load Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-open.png). In this way, you can apply the same event to different simulation states or configurations.
+
+Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)
