@@ -1,4 +1,4 @@
-# Main Controls
+### Main Controls
 
 The **Main Controls** of the simulation can be found in the top-left buttons of the interface.
 
@@ -14,7 +14,7 @@ The first four buttons are straight forward in the way they work. However, there
 
 The last two buttons are initially straightforward. The save current state button ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png) will keep a copy of the current simulation state, whereas the reload button ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png) will recover this state after resuming the progression. However, they also provide a subtle feature; the saved state will become the state against which the current state of the simulation is compared, e.g. to check for the similarity (See Response Variables). The response variables of both states, saved and current, are showed in the Status Bar on the bottom, whereas the graphs shows their progression.
 
-# Simulation states files
+### Simulation states files
 
 Apart from saving and reloading a state on memory with the Save State ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png) and Reload ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png) button, it is possible to save a state in a file with `File -> Save Simulation State` and `File -> Load Simulation State`. This can be useful for several things:
 
@@ -26,7 +26,7 @@ Apart from saving and reloading a state on memory with the Save State ![Save Sta
 
  * Any stored state file can be used to run simulation in the Batch Mode (See [Batch Mode]())
 
-# Speed Bar
+### Controlling the speed
 
 Below the Main Controls (figure above), there is the **Speed Bar**:
 
