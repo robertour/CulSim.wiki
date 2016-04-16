@@ -1,6 +1,6 @@
-The cultural panel show the progression of the cultures as the simulation advances. There is four panels in total, one representing the agents belief space, and the other three the institutions. The *Institutions including homophily Axelrod (1997) - Ulloa(2016)* model (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) is the only one that includes institutions, and therefore the only one that uses the four panels
+The cultural panels show the progression of the cultures as the simulation advances. There is four panels in total, one representing the agents belief space, and the other three the institutions. The *Institutions including homophily Axelrod (1997) - Ulloa(2016)* model (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) is the only one that includes institutions, and therefore the only one that uses the four panels
 
-![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-)
+![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-CulturalPanels.png)
 
 * **Cultural Space (top-left)**: Each agent is represented in its corresponding location in the World (grid). The color of the agent reflects its cultural vector, that is picked up according to the trait values. The default number of features (6) and traits (15 + 1 foreigner triat) (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) have been selected in order to use the maximum spectrum of computer screen colors (i.e. 6 hexadecimal values), higher values might be missleading in terms of the shown colors. In general, they will provide an idea of the simulation state but the graph panels (See [Response Variables]()) are a more reliable way of supervising the sate.
 
@@ -10,11 +10,6 @@ The cultural panel show the progression of the cultures as the simulation advanc
 
 * **Existent Institutions**: This panel just show the location (and not the color) of the existent institutions. It is useful in cases in which one culture is very dark or almost black which is the background of the **Institutions** panel, and therefore, it might not be possible to visualize the representation. The **Existent Institutions** make it easy to detect those institutions.
 
+One last text panel reports on important ocurrences in the simulation, e.g. initializations, errors, final states. 
 
-
-
-
-
-
-
-
+![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-Output.png)
