@@ -68,8 +68,6 @@ You can create combination of events with the Add Event Button ![Add Event Butto
 
 ![Event Set](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventSet.png)
 
-The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid.
+The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid. You can start a new event set by cleaning the list with the Clean Event Set Button ![Clean Event Set Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-clear-list.png)
 
-The composed events can be saved or loaded to files with the ![Save Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-save.png) and ![Load Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-open.png). In this way, you can apply the same event to different simulation states or configurations.
-
-Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)
+The composed events can be saved or loaded to files with the ![Save Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-save.png) and ![Load Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-open.png). In this way, you can apply the same event to different simulation states or configurations. Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)
