@@ -32,7 +32,15 @@ Below the Main Controls (figure above), there is the **Speed Bar**:
 
 ![Speed Controller](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Control-Speed.png)
 
-The Speed Bar will control the simulation speed by different mechanisms, the most obvious being the reduction the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: (1) results are calculated from the current state of the simulation, (2) the current response variables are sent to the results files (See Output Files), (3) the interface is updated with the current results, and (4) the simulation checks for current queued events and execute them, if any. 
+The Speed Bar will control the simulation speed by different mechanisms, the most obvious being the reduction the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
+
+* Results are calculated from the current state of the simulation
+
+* The current response variables are sent to the results files (See Output Files)
+
+* The interface is updated with the current results
+
+* The simulation checks for current queued events and execute them, if any. 
 
 It is called speed because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized in the interface. This also affects the reactions to changes on the speed bar!, i.e. when the bar is slided towards a different speed, it could take some time to update because the current checkpoint needs to finish in order to update the variable. The results on the results file for the current simulation (See Output) will also be affected because the current results are sent during checkpoints; basically the results would not be stored in regular intervales (in terms of number of iterations).
 
