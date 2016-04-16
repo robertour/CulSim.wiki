@@ -56,7 +56,7 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
 #### Parameter Change Event
 
-An special case for the configuration of events is the **Parameter Change Event**. The configuration of this event consist in simply selecting the new parameters that we want apply to the simulation. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
+A special case for the configuration of events is the **Parameter Change Event**. The configuration of this event consist in simply selecting the new parameters that we want apply to the simulation. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
 
 ![Parameter Change Dialog](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-ParameterChangeDialog.png)
 
