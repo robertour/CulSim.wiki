@@ -8,6 +8,29 @@ The simulation keep record of a big amount of response variables that are used i
 
 Here is a comprehensive list of the simulation response variables and counters.
 
+* **Simulation counters**:
+
+ * Epoch: an epoch passes each time the current state of the simulation is saved to memory (with the Save State button ![Save State Button](![Save State](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png)) or into a file (`File -> Save Simulation State`)
+
+ * **Generation**: It is the total number of iterations of all epochs.
+
+ * **Iteration**: The current interation in the current epoch.
+
+* **Simulation response variables**:
+
+ * **Energy**: It is an abstract response variable that meassures how culturally different are agents compared to their immediate neighboors. Each agent compare its cultural vector with its adyacent neighbors; then the energy counts each time there is a different trait among them. For normalization purposes, the maximum value that a simulation could have is given by the adyancent features (`((Rows*(Rows-1)+(Columns*(Columns-1))*Features`).
+
+ * **Cultural measurements**:
+
+  * **Cultures**: Number of culture in the system. Two agents belong to the same culture if they are adyacent neighbors and they share the same traits in their cultural vector.
+
+  * **Biggest culture**: The culture that contains most of the agents.
+
+  * **Cultural similarities**: The current cultures of the simulation can always be compared with the cultures of last saved state of the simulation, either by the Save State Button ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png), or by saving them in a file (`File -> Save Simulation State`). They are several ways of comparing two cultural states. 
+
+   * **Position similarity**: First, the average centers of all the cultures in the current and saved simulation states are calculated (and normalized according to the total rows and columns in the world grid). Second, each center of the cultures of the current simulation state is matched with the nearest center in the cultures of the saved simulation state. Third, the inverse difference (i.e. `1 - difference`) between these two centers is added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
+
+   * **Size similarity**: First, the size (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are calculated (and normalized according to the total agents in the world). Second, each size of the cultures of the current simulation state is matched with the most similar size in the cultures of the saved simulation state. Third, the inverse difference (`1 - difference`) between these two sizes are added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
 epoch	
 generation	
