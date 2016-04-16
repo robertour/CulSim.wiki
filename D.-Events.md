@@ -14,13 +14,13 @@ An event depend on a distribution that will select which agents or institutions 
 
 * **Institutional content removal** groups two types of events that removes traits in the institutions:
 
- * **Partial**: Some traits are removed from a group of institutions. The distribution of the event affects the traits.
+ * **Partial**: Some traits are removed from a group of institutions. The distribution of the event affects the traits. When a **Non Probablistic Distribution** (see Configure Events Section) is used for this event, then there is no different between this event (**Partial**) and the next (**Full**).
 
  * **Full**: All traits are removed from a group of institutions. The distribution of the event affects all the traits of the insitution.
 
 * **Institutional conversion** groups two types of events that instroduces foreigner (invader) traits in the institutions. This invader trait is new in the population and different from any of the existing traits at the beginning of the simulation:
 
- * **Partial**: Some traits from some institutions are converted towards a foreigner (invader) trait. The distribution of the event affects some traits of the institutions.
+ * **Partial**: Some traits from some institutions are converted towards a foreigner (invader) trait. The distribution of the event affects some traits of the institutions. When a **Non Probablistic Distribution** (see Configure Events Section) is used for this event, then there is no different between this event (**Partial**) and the next (**Full**).
 
  * **Full**: All traits from some institutions are converted towards a foreigner (invader) trait. The distribution of the event affects all the traits of the institutions.
 
@@ -46,8 +46,13 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
  * **Uniform Distribution**: It assignes the same probability to all agents are institutions. The only parameter in this distribution is the probability of an event occuring to an agent or insititution.
 
- * **Aprox. Normal Distribution**: It assignes probabilities to each agent or institution according to the normal distribution. The agent in the center of the distribution receives a probability of 1.0, and the other agents receive a probability depending on the distance of this center. The first two parameters indicated in which row and column the distribution will be centered, and the second parameter the standard deviation to indicated how much will the event spread from its center.
+ * **Aprox. Normal Distribution**: It assignes probabilities to each agent or institution according to the normal distribution. The agent in the center of the distribution receives a probability of 1.0, and the other agents receive a probability depending on the distance of this center. The first two parameters indicated in which row and column the distribution will be centered, and the third parameter the standard deviation to indicated how much the event spreads from its center.
 
+* **Non Probabilistic Distributions**: This distributions select the agents or institution that will be affected by the event. The event will ocurr with probability 1.0 to the agents or institutions selected. When a Non Probabilistic Distribution is used for the **Institution Content Remove** and **Institution Conversion** then there is no difference between the **Partial** and **Full** version of their events. 
+
+ * **Neumann (non probabilistic)**: This distribution uses von Neuman neighborhoods of distance r to distribute the events to select the agents or institutions that will be affected by the event.  The first two parameters indicated in which row and column the neighborhood will be centered, and the third parameter indicate the radius of the neighborhood that indicate how long the event spreads from its center.
+
+ * **Rectangular**:  This distribution uses two coordinates (given in rows and colums) to define a rectangle in the grid. The institutions or agents that fall into this rectangle are the ones that will be affected by the event. The first two parameters indicate the first coordinate of the rectangle, and the last two parameters the second coordinate of the rectangle.
 
 
 ### Composed Events
