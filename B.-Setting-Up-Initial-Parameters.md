@@ -32,7 +32,7 @@ In order to change the initial configuration of the simulation, you can click in
 
  * **Radius**: The radius of the (Von Neumann neighborhood)[https://en.wikipedia.org/wiki/Von_Neumann_neighborhood] also known as the Manhattan distance. For example, the image below shows a Von Neumann neighborhood of radius 6.
 
-![Von Neumann neighborhood](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0153334.g001)
+ ![Von Neumann neighborhood](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0153334.g001)
 
  * **Features**: The size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
 
@@ -54,7 +54,7 @@ In order to change the initial configuration of the simulation, you can click in
 
  * **Propaganda:** The inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a propagandistic process. A propagandistic process is a top-down process which consists on an institution propagating a trait among the agents that belong to it. Which trait (and corresponding feature) is decided based on the most *conflicting* trait, i.e. the one that produces more dissimilarity between the institution and its agents.
 
-* ** Load and save configurations**: This section at the bottom of the dialog is helpful to load interesting configurations, some that are similar to experiments executed previously in literature, and others that the user can save.
+* **Load and save configurations**: This section at the bottom of the dialog is helpful to load interesting configurations, some that are similar to experiments executed previously in literature, and others that the user can save.
 
  * **Load Preset**: These configurations resemble experiments that have been used in previous literature.
 
