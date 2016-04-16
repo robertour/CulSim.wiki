@@ -1,5 +1,5 @@
 
-### Execute a simulation a save the state:
+### Execute a simulation and save its state:
 
  1. Start the Cultural Simulator:
 
