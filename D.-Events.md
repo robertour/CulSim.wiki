@@ -1,6 +1,6 @@
 ### Single Events
 
-The Event panels show the events that can executed inside the simulation.
+The Event Panels control the events that can executed inside the simulation.
 
 ![Event Panels]()
 
@@ -57,3 +57,8 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
 ### Composed Events
 
+You can create combination of events with the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/list-add.png). The events are added in the Event Set:
+
+
+The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. For example, this would be useful to simulate an invasion occuring on two different locations of the grid.
+ 
