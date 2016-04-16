@@ -50,7 +50,7 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
 * **Non Probabilistic Distributions**: This distributions select the agents or institution that will be affected by the event. The event will ocurr with probability 1.0 to the agents or institutions selected. When a Non Probabilistic Distribution is used for the **Institution Content Remove** and **Institution Conversion** then there is no difference between the **Partial** and **Full** version of their events. 
 
- * **Neumann (non probabilistic)**: This distribution uses von Neuman neighborhoods of distance r to distribute the events to select the agents or institutions that will be affected by the event.  The first two parameters indicated in which row and column the neighborhood will be centered, and the third parameter indicate the radius of the neighborhood that indicate how long the event spreads from its center.
+ * **Neumann**: This distribution uses von Neuman neighborhoods of distance r to distribute the events to select the agents or institutions that will be affected by the event.  The first two parameters indicated in which row and column the neighborhood will be centered, and the third parameter indicate the radius of the neighborhood that indicate how long the event spreads from its center.
 
  * **Rectangular**:  This distribution uses two coordinates (given in rows and colums) to define a rectangle in the grid. The institutions or agents that fall into this rectangle are the ones that will be affected by the event. The first two parameters indicate the first coordinate of the rectangle, and the last two parameters the second coordinate of the rectangle.
 
