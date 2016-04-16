@@ -54,6 +54,14 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
  * **Rectangular**:  This distribution uses two coordinates (given in rows and colums) to define a rectangle in the grid. The institutions or agents that fall into this rectangle are the ones that will be affected by the event. The first two parameters indicate the first coordinate of the rectangle, and the last two parameters the second coordinate of the rectangle.
 
+#### Parameter Change Event
+
+An special case for the configuration of events is the **Parameter Change Event**. The configuration of this event consist in simply selecting the new parameters that we want apply to the simulation. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
+
+![Parameter Change Dialog](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-ParameterChangeDialog.png)
+
+It is possible to change most of the parameters that were set in the initial parameters set up (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) except for those that involves changes in static data structures (arrays) such as the size of the grid, the cultural vector, or the neighbors. 
+
 ### Composed Events
 
 You can create combination of events with the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/list-add.png). The events are added in the Event Set:
