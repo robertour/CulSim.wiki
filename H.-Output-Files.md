@@ -28,79 +28,70 @@ The following tables shows the names of the column of the csv files, i.e. the re
 
 ###### Parameters of the simulation
 
-| type
-| initialization
-| iterations
-| checkpoint
+| Column    | Corresponding [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
+| --------- | - |
+| type |  |
+| initialization |  |
+| iterations |  |
+| checkpoint |  |
+| rows |  |
+| cols |  |
+| radius |  |
+| features |  |
+| traits |  |
+| mutation |  |
+| selection_error |  |
+| institutional_influence |  |
+| agent_loyalty |  |
+| democracy |  |
+| propaganda |  |
 
-| rows
-| cols
-| radius
-| features
-| traits
+###### Response variables
 
-
-| mutation
-| selection_error	
-
-| institutional_influence
-| agent_loyalty
-| democracy
-| propaganda
-
-###### Counters of the simulation
-
-epoch
-generation
-iteration
-
-###### Response Variables
-
-energy	cultures	biggest_cluster	full_sim	pos_sim	siz_sim	bel_sim	neumann_cultures	biggest_neumann_culture	neumann_full_sim	neumann_pos_sim	neumann_siz_sim	neumann_bel_sim	institutions	biggest_institution	pixel_institution_similarity	alife	foreign	pixel_similarity	destroyed_institutions	stateless	apostates	removed_institutions	removed_traits	converted_institutions	converted_traits	invaders	casualties
+| Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| epoch |  |
+| generation |  |
+| iteration |  |
 
 
+| Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| energy | Energy |
+| pixel_similarity | Pixel Similarity |
 
-////////////
-epoch	
-generation	
-iteration
+| Column    | Corresponding [Cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| cultures |  |
+| biggest_cluster |  |
+| full_sim |  |
+| pos_sim |  |
+| siz_sim |  |
+| bel_sim |  |
+| neumann_cultures |  |
+| biggest_neumann_culture |  |
+| neumann_full_sim |  |
+| neumann_pos_sim |  |
+| neumann_siz_sim |  |
+| neumann_bel_sim |  |
 
-energy	
-
-cultures
-biggest_cluster	
-full_sim
-
-pos_sim	
-siz_sim	
-bel_sim	
-
-neumann_cultures
-biggest_neumann_culture
-neumann_full_sim
-
-neumann_pos_sim
-neumann_siz_sim
-neumann_bel_sim
-
-institutions
-biggest_institution
-pixel_institution_similarity
-
-alife 
-foreign
-pixel_similarity
+| Column    | Corresponding [Institutional Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| institutions |  |
+| biggest_institution |  |
+| institution_similarity |  |
 
 
-destroyed_institutions
-stateless
-apostates
-removed_institutions
-removed_traits
-converted_institutions
-converted_traits
-invaders
-casualties
-
-
-
+| Column    | Corresponding [Event-related Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| alife |  |
+| foreign |  |
+| destroyed_institutions |  |
+| stateless |  |
+| apostates |  |
+| removed_institutions |  |
+| removed_traits |  |
+| converted_institutions |  |
+| converted_traits |  |
+| invaders |  |
+| casualties |  |
