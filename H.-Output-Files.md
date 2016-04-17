@@ -21,78 +21,79 @@ The following tables shows the names of the column of the csv files, i.e. the re
 ##### Identifiers and timestamps:
 
 | Column    | Description |
-| --------- | - |
-| id        | Unique identifier for a simulation inside an experiment |
-| timestamp | The timestamp where this line was printed |
-| duration  | The diferrence between the current timestamp and when the experiment was started|
+| --------- | --- |
+| `id`        | Unique identifier for a simulation inside an experiment |
+| `timestamp` | The timestamp where this line was printed |
+| `duration`  | The diferrence between the current timestamp and when the experiment was started|
 
 ###### Parameters of the simulation
 
 | Column    | Corresponding [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
-| --------- | - |
-| type |  |
-| initialization |  |
-| iterations |  |
-| checkpoint |  |
-| rows |  |
-| cols |  |
-| radius |  |
-| features |  |
-| traits |  |
-| mutation |  |
-| selection_error |  |
-| institutional_influence |  |
-| agent_loyalty |  |
-| democracy |  |
-| propaganda |  |
+| --------- | --- |
+| `type` |  |
+| `initialization` |  |
+| `iterations` |  |
+| `checkpoint` |  |
+| `rows` |  |
+| `cols` |  |
+| `radius` |  |
+| `features` |  |
+| `traits` |  |
+| `mutation` |  |
+| `selection_error` |  |
+| `institutional_influence` |  |
+| `agent_loyalty` |  |
+| `democracy` |  |
+| `propaganda` |  |
 
 ###### Response variables
 
 | Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| epoch | Epoch |
-| generation | Generation |
-| iteration | Iteration |
+| --------- | --- |
+| `epoch` | Epoch |
+| `generation` | Generation |
+| `iteration` | Iteration |
 
 | Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| energy | Energy |
-| pixel_similarity | Pixel Similarity |
+| --------- | --- |
+| `energy` | Energy |
+| `pixel_similarity` | Pixel Similarity |
 
 | Column    | Corresponding [Cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| cultures | Cultures |
-| biggest_culture | Biggest Culture |
-| full_sim | Full similarity |
-| pos_sim | Position similarity |
-| size_sim | Size similarity |
-| traits_sim | Traits similarity |
+| --------- | --- |
+| `cultures` | Cultures |
+| `biggest_culture` | Biggest Culture |
+| `full_sim` | Full similarity |
+| `pos_sim` | Position similarity |
+| `size_sim` | Size similarity |
+| `traits_sim` | Traits similarity |
 
 | Column    | Corresponding [Von Neumann cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| neumann_cultures | Neumann cultures |
-| biggest_neumann_culture | Neumann biggest culture |
-| neumann_full_sim | Full similarity |
-| neumann_pos_sim | Position similarity |
-| neumann_size_sim | Size similarity |
-| neumann_traits_sim | Traits similarity |
+| --------- | --- |
+| `neumann_cultures` | Neumann cultures |
+| `biggest_neumann_culture` | Neumann biggest culture |
+| `neumann_full_sim` | Full similarity |
+| `neumann_pos_sim` | Position similarity |
+| `neumann_size_sim` | Size similarity |
+| `neumann_traits_sim` | Traits similarity |
 
 | Column    | Corresponding [Institutional measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| institutions | Institutions |
-| biggest_institution | Biggest institution |
-| institution_similarity | Institution similarity |
+| --------- | --- |
+| `institutions` | Institutions |
+| `biggest_institution` | Biggest institution |
+| `institution_similarity` | Institution similarity |
 
 | Column    | Corresponding [Event-related measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
-| --------- | - |
-| alife | Alife |
-| foreign | Foreign |
-| destroyed_institutions | Destroyed Institutions |
-| stateless | Stateless |
-| apostates | Apostates |
-| removed_institutions | Removed institutions |
-| removed_traits | Removed traits |
-| converted_institutions | Converted institutions |
-| converted_traits | Converted traits |
-| invaders | Invaders |
-| casualties | Casualties |
+| --------- | --- |
+| `alife` | Alife |
+| `foreign` | Foreign |
+| `destroyed_institutions` | Destroyed Institutions |
+| `stateless` | Stateless |
+| `apostates` | Apostates |
+| `removed_institutions` | Removed institutions |
+| `removed_traits` | Removed traits |
+| `converted_institutions` | Converted institutions |
+| `converted_traits` | Converted traits |
+| `invaders` | Invaders |
+| `casualties` | Casualties |
+
