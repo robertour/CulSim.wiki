@@ -29,7 +29,7 @@ The Status Bar on the bottom display most of the initializaton parameters and re
 | ------------------------- | -----------------------|
 | `S`\|`C`                  | (S)aved or (C)urrent state |
 | `E1`\|`E2`\|`E3`\|`Inst.` | Identifier of the model, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
-| `R`|`S`                   | (R)andom or (S)tatic (non-random) initialization, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)
+| `R`\|`S`                   | (R)andom or (S)tatic (non-random) initialization, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)
 | `#x#(#)`                  | Rows x Columns (Radius), e.g. 32x32(6) |
 | `F/T`                     | Features / Traits |
 | `M/S`                     | Mutation / Selection error |
@@ -38,23 +38,9 @@ The Status Bar on the bottom display most of the initializaton parameters and re
 | `@ #/#/#                  | Epoch / Generation / Iteration |
 | `E`                       | Energy |
 | `PS`                      | Pixel Similarity |
-| `Cultures:#/#/#=#*#*#`    | Cultures / Biggest Culture / Full Similarity = Position Similarity * Size Similarity * Traits similarity |
-| `Neumann's:#/#/#=#*#*#`   | Neuman Cultures / Neuman Biggest Culture / Neuman Full Similarity = Neuman Position Similarity * Neuman Size Similarity * Neuman Traits similarity |
+| `Cultures:#/#/#=#*#*#`    | Cultures / Biggest culture / Full similarity = Position similarity * Size similarity * Traits similarity |
+| `Neumann's:#/#/#=#*#*#`   | Neumann cultures / Neumann biggest culture / Neumann full similarity = Neumann position similarity * Neumann size similarity * Neumann traits similarity |
+| `Inst.:#/#/#`             | Institutions / Biggest institution / Institution similarity |
+| `Traits: #/#`             | Foreigners / Alife |
 
-Based model(Random(R) or Static (S)) RowsxColumns(Radius): Features/Traits:F/T | Mutation/Sel. Error:M/S | "Inst. Influence/Agent Loyalty:a/a\' | Democracy/Propaganda:D/P @ Epoch" 
-				+ "|Generation (Energy: E | Cultures: total/"
-				+ "biggest/similarity="
-				+ "position similarity*"
-				+ "size similarity*"
-				+ "beliefs similarity | " 
-				+ "Neumann's: total/"
-				+ "biggest/similarity="
-				+ "position similarity*"
-				+ "size similarity*"
-				+ "beliefs similarity | " 
-				+ "Institutions: total/"
-				+ "biggest/pixel_institution_similarity | " 
-				+ "Pixel: foreigners/alife/similarity)";
-
-
-
+A tool tip text is also provided for a reminder of the parameter and response variable names. 
