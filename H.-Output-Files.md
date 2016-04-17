@@ -1,6 +1,6 @@
 The Cultural Simulator uses a workspace directory, which is the directory that contains the results folder, another directory where the results are stored. An execution could be composed by one simulation which is the case when the main controls of the simulation are used (See [C. Control the simulation](https://github.com/robertour/cultural-simulations/wiki/C.-Control-the-simulation)), or by several simulations (either repetitions of the same or different configurations) which is the common case when the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface) are used. In either case, the output structure inside a result folder is the same.
 
-When using the [main interface](https://github.com/robertour/cultural-simulations/wiki/C.-Control-the-simulation), the results folder name is **`results`**, however if there is already a folder with that name then a number is added after the name, e.g. **`results0`**. This happens quite often, so you will always find the results of your last execution in the folder with the highest number after the results. When using the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), the results folder name is **`batchmode`**, and the same ennumeration rules apply.
+When using the [main interface](https://github.com/robertour/cultural-simulations/wiki/C.-Control-the-simulation) or the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), the results folder name is **`results`**, however if there is already a folder with that name then a number is added after the name, e.g. **`results0`**. This happens quite often, so you will always find the results of your last execution in the folder with the highest number after the results.
 
 The following is the structure inside a result folder regardless if it was generated with the [main interface](https://github.com/robertour/cultural-simulations/wiki/C.-Control-the-simulation), the [batch mode interface](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or the [command line interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface):
 
@@ -8,27 +8,16 @@ The following is the structure inside a result folder regardless if it was gener
 
 * **`simulations`**: a  directory containint the final state of the each executed simulation. This files can be opened with `File->Load Simulation State` to visualize the state at the end of the execution. More importantly, this files, can be used to build experimental designs in which the effects of different events are compared against the same set of simulation states (see  [I. Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or [J. Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface))
 
-* **`results.csv`**: a csv file that collects all the [response variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) and [parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) at the end of the simulation. The results.csv file name could vary if an id is used in the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface)
+* Results file (**`results.csv`**): a csv file that collects all the [response variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) and [parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) at the end of the simulation. The `results.csv` file name will vary if an id is used in the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface)
 
-Apart from this directories, the resultset directories
+* **`events.txt`**: a forlder that contains a description of the executed [events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) inside the simulation when the [Batch Mode ](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface)) are used.
 
+Apart from the results directory (and its internal structure), another directory, called **`resultset`**, is generated in the workspace. This directory will contain a copy of the **`results.csv`** file, adding the folder name to the file name (e.g. `results0-results.csv`). When several experiments are executed, the resultset directory will contain all the results files, which is practical when you want to open the results in a statistical tool or you simply want to take (zip, send, or backup) the main results all together. This basically avoids going to each result folder to collect the results.
 
-recursivity when directory is an input
+When the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface) are used to execute simulations from a results directory (e.g. to execute two different types of [Events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) in the same simulation state sets), then the input folder that contains the **`simulations`** folder becomes the workspace folder. From there, all the previous rules of the internarl structure remain valid.
 
+The following table shows the names of the column of the csv files, i.e. the result file and the files contained in the `progression` folder:
 
-
-
-====
-
-destroyed_institutions
-stateless
-apostates
-removed_institutions
-removed_traits
-converted_institutions
-converted_traits
-invaders
-casualties
 
 
 ////////////
