@@ -1,4 +1,4 @@
-The Graphs Panel and Status Bar display values of the responses variables. The Graph Panels shows how the normalized response variable progresses over time whereas the Status Bar displays the absolute values of the current and the saved state.
+The Graphs Panel and Status Bar display values of the responses variables. The Graph Panels show how the normalized response variable progresses over time whereas the Status Bar displays the absolute values of the current and the saved state.
 
 #### Graph Panels
 
