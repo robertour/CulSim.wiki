@@ -31,7 +31,7 @@ Starting from the left, there is a lot of initials that need to be interpreted i
 | Initials                  | Response Variable      |
 | ------------------------- | -----------------------|
 | `S`\|`C`                  | (S)aved or (C)urrent state |
-| `E1`\|`E2`\|`E3`\|`Inst.` | Identifier of the model, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
+| `E1`\|`E2`\|`E3`\|`INST` | Identifier of the model, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
 | `R`\|`S`                   | (R)andom or (S)tatic (non-random) initialization, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)
 | `#x#(#)`                  | Rows x Columns (Radius), e.g. 32x32(6) |
 | `F/T`                     | Features / Traits |
