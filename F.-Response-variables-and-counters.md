@@ -68,6 +68,8 @@ This set of responses variables are equivalent to the cultural measurements with
 
 ##### Event-related response variables:
 
+These response variables are related to events that were executed in the simulation (See [D. Events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) for details of the event types)
+
  * **Alife**: Amount of alife traits. This is related to genocide events, in which a dead agent is represent by setting all the traits in its cultural vector with a special dead trait
 
  * **Foreign**: Amount of foreign traits. Foreign traits in the population are introduced directly during the invasion events, and indirectly during institutional conversion events. This meassurement shows the dispersion of foreing traits in the population
