@@ -10,7 +10,7 @@ Here is a comprehensive list of the simulation response variables and counters.
 
 * **Simulation counters**:
 
- * Epoch: an epoch passes each time the current state of the simulation is saved to memory (with the Save State button ![Save State Button](![Save State](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png)) or into a file (`File -> Save Simulation State`)
+ * **Epoch**: an epoch passes each time the current state of the simulation is saved to memory (with the Save State button ![Save State Button](![Save State](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png)) or into a file (`File -> Save Simulation State`)
 
  * **Generation**: It is the total number of iterations of all epochs.
 
@@ -32,9 +32,9 @@ Here is a comprehensive list of the simulation response variables and counters.
 
    * **Size similarity**: First, the size (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are calculated (and normalized according to the total agents in the world). Second, each size of the cultures of the current simulation state is matched with the most similar size in the cultures of the saved simulation state. Third, the inverse difference (`1 - difference`) between these two sizes are added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
-   * **Beliefs similarity**: First, the cultural vectors (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are stored in lists. Second, each cultural vector of the cultures of the current simulation state is matched with the most similar cultural vector (the one that has more traits in common) in the cultures of the saved simulation state. Third, the similarity between these two cultural vectors is calculated and normalized dividing by the number of features that the vectors have, and then added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
+   * **Traits similarity**: First, the cultural vectors (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are stored in lists. Second, each cultural vector of the cultures of the current simulation state is matched with the most similar cultural vector (the one that has more traits in common) in the cultures of the saved simulation state. Third, the similarity between these two cultural vectors is calculated and normalized dividing by the number of features that the vectors have, and then added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
-   * **Full similarity**: 
+   * **Full similarity**: This similarity meassurement combines the previous three into one. First, the position, size and cultural vectors of all the cultures in the current and saved simulation states are calculated. Second, each culture in the current simulation is match with the most similar culture in all these three criteria; this similarity between the three values (position, size  and cultural traits) is calculated by multiplying each individual similarity. Third, the similarity of the match cultures are added to the full similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
 epoch	
 generation	
