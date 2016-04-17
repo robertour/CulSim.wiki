@@ -18,7 +18,7 @@ When the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-
 
 The following tables shows the names of the column of the csv files, i.e. the result file and the files contained in the `progression` folder.
 
-##### Identifiers and timestamps:
+###### Identifiers and timestamps:
 
 | Column    | Description |
 | --------- | --- |
@@ -28,38 +28,42 @@ The following tables shows the names of the column of the csv files, i.e. the re
 
 ###### Parameters of the simulation
 
-| Column    | Corresponding [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
+| Column    | [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
 | --------- | --- |
-| `type` |  |
-| `initialization` |  |
-| `iterations` |  |
-| `checkpoint` |  |
-| `rows` |  |
-| `cols` |  |
-| `radius` |  |
-| `features` |  |
-| `traits` |  |
-| `mutation` |  |
-| `selection_error` |  |
-| `institutional_influence` |  |
-| `agent_loyalty` |  |
-| `democracy` |  |
-| `propaganda` |  |
+| `model` | Model |
+| `random_initialization` | Random initialization |
+| `iterations` | Interations |
+| `speed` | Speed |
+| `rows` | Rows |
+| `cols` | Columns |
+| `radius` | Radius |
+| `features` | Features |
+| `traits` | Traits |
+| `mutation` | Mutation |
+| `selection_error` | Selection Error |
+| `institutional_influence` | Influence |
+| `agent_loyalty` | Loyalty |
+| `democracy` | Democracy |
+| `propaganda` | Propaganda |
 
-###### Response variables
+###### Simulation counters
 
-| Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| Column    | [Simulation counter](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `epoch` | Epoch |
 | `generation` | Generation |
 | `iteration` | Iteration |
 
-| Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+###### Simulation measurements
+
+| Column    | [Simulation measurement](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `energy` | Energy |
 | `pixel_similarity` | Pixel Similarity |
 
-| Column    | Corresponding [Cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+###### Cultural measurements
+
+| Column    | [Cultural meassurement](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `cultures` | Cultures |
 | `biggest_culture` | Biggest Culture |
@@ -68,7 +72,9 @@ The following tables shows the names of the column of the csv files, i.e. the re
 | `size_sim` | Size similarity |
 | `traits_sim` | Traits similarity |
 
-| Column    | Corresponding [Von Neumann cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+###### Von Neumann cultural measurements
+
+| Column    | [Von Neumann cultural meassurement](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `neumann_cultures` | Neumann cultures |
 | `biggest_neumann_culture` | Neumann biggest culture |
@@ -77,13 +83,17 @@ The following tables shows the names of the column of the csv files, i.e. the re
 | `neumann_size_sim` | Size similarity |
 | `neumann_traits_sim` | Traits similarity |
 
-| Column    | Corresponding [Institutional measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+###### Institutional measurements
+
+| Column    | [Institutional measurement](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `institutions` | Institutions |
 | `biggest_institution` | Biggest institution |
 | `institution_similarity` | Institution similarity |
 
-| Column    | Corresponding [Event-related measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+###### Event-related measurements
+
+| Column    | [Event-related measurement](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | --- |
 | `alife` | Alife |
 | `foreign` | Foreign |
