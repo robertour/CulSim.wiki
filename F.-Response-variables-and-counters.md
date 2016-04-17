@@ -21,10 +21,9 @@ Here is a comprehensive list of the simulation response variables and counters.
  * **Energy**: It is an abstract response variable that meassures how culturally different are agents compared to their immediate neighboors. Each agent compare its cultural vector with its adyacent neighbors; then the energy counts each time there is a different trait among them. For normalization purposes, the maximum value that a simulation could have is given by the adyancent features (`((Rows*(Rows-1)+(Columns*(Columns-1))*Features`).
 
  * **Cultural measurements**:
+  - **Cultures**: Number of culture in the system. Two agents belong to the same culture if they are adyacent neighbors and they share the same traits in their cultural vector.
 
-  * **Cultures**: Number of culture in the system. Two agents belong to the same culture if they are adyacent neighbors and they share the same traits in their cultural vector.
-
-  * **Biggest culture**: The culture that contains most of the agents.
+  - **Biggest culture**: The culture that contains most of the agents.
 
   * **Cultural similarities**: The current cultures of the simulation can always be compared with the cultures of last saved state of the simulation, either by the Save State Button ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png), or by saving them in a file (`File -> Save Simulation State`). They are several ways of comparing two cultural states. 
 
