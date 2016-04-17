@@ -5,7 +5,7 @@ The progression of the simulation is not registered in each iteration, but durin
  1. [Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) are calculated according to the current state of the simulation
  2. The response variables are sent to the [progression output file(s)](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)
  3. The [cultural panels](https://github.com/robertour/cultural-simulations/wiki/E.-Cultural-Panels) [graphs and status bar](https://github.com/robertour/cultural-simulations/wiki/G.-Graphs-and-Status-Bar) are updated with the current results
- 4. The simulation checks for current queued events and execute them, if any.
+ 4. The simulation checks for current queued [events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) and execute them, if any.
  5. The simulation check if the simulation has been paused ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png) or stopped ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png) 
 
 ### Main Controls
