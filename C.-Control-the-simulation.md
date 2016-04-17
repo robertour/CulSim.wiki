@@ -1,3 +1,13 @@
+The simulation advances according to **iterations**. An iteration has passed when all agents have had on average on opportunity of interaction (i.e. of an agent transmitting a triat to another agent); there is as many opportunities of iterations as agents in the system in an iteration though not necessarily all agents receive an opportunity in each iteration because they are selected randomly. It is an opportunity of iteration because the select ageng might reject the interaction for several reasons, e.g. there was a selection error or the homophily wasn't enough (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
+
+The progression of the simulation is not registered in each iteration, but during the **checkpoints**. A checkpoint occurs each `s` iteration, the parameter `s` is called speed(See Speed Bar below and [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). During a checkpoint, all the following things occur:
+
+ 1. [Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) are calculated according to the current state of the simulation
+ 2. The response variables are sent to the [progression output file(s)](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)
+ 3. The [cultural panels](https://github.com/robertour/cultural-simulations/wiki/E.-Cultural-Panels) [graphs and status bar](https://github.com/robertour/cultural-simulations/wiki/G.-Graphs-and-Status-Bar) are updated with the current results
+ 4. The simulation checks for current queued events and execute them, if any.
+ 5. The simulation check if the simulation has been paused ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png) or stopped ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png) 
+
 ### Main Controls
 
 The **Main Controls** of the simulation can be found in the top-left buttons of the interface.
@@ -32,7 +42,7 @@ Below the Main Controls (figure above), there is the **Speed Bar**:
 
 ![Speed Controller](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Control-Speed.png)
 
-The Speed Bar will control the simulation speed by different mechanisms, the most obvious being the reduction the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
+The Speed Bar will control the simulation speed by different mechanisms, e.g. reducing the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
 
 * Results are calculated from the current state of the simulation
 
@@ -42,6 +52,6 @@ The Speed Bar will control the simulation speed by different mechanisms, the mos
 
 * The simulation checks for current queued events and execute them, if any. 
 
-It is called speed because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized in the interface. This also affects the reactions to changes on the speed bar!, i.e. when the bar is slided towards a different speed, it could take some time to update because the current checkpoint needs to finish in order to update the variable. The results on the results file for the current simulation (See Output) will also be affected because the current results are sent during checkpoints; basically the results would not be stored in regular intervales (in terms of number of iterations).
+It is called speed because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized in the interface. This also affects the reactions to changes on the speed bar, i.e. when the bar is slided towards a different speed, it could take some time to update because the current checkpoint needs to finish in order to update the variable. The results on the results file for the current simulation (See Output) will also be affected because the current results are sent during checkpoints; basically the results would not be stored in regular intervales (in terms of number of iterations).
 
 
