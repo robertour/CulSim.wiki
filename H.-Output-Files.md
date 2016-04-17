@@ -50,10 +50,9 @@ The following tables shows the names of the column of the csv files, i.e. the re
 
 | Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | - |
-| epoch |  |
-| generation |  |
-| iteration |  |
-
+| epoch | Epoch |
+| generation | Generation |
+| iteration | Iteration |
 
 | Column    | Corresponding [Simulation counters](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | - |
@@ -62,36 +61,38 @@ The following tables shows the names of the column of the csv files, i.e. the re
 
 | Column    | Corresponding [Cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | - |
-| cultures |  |
-| biggest_cluster |  |
-| full_sim |  |
-| pos_sim |  |
-| siz_sim |  |
-| bel_sim |  |
-| neumann_cultures |  |
-| biggest_neumann_culture |  |
-| neumann_full_sim |  |
-| neumann_pos_sim |  |
-| neumann_siz_sim |  |
-| neumann_bel_sim |  |
+| cultures | Cultures |
+| biggest_culture | Biggest Culture |
+| full_sim | Full similarity |
+| pos_sim | Position similarity |
+| size_sim | Size similarity |
+| traits_sim | Traits similarity |
 
-| Column    | Corresponding [Institutional Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| Column    | Corresponding [Von Neumann cultural meassurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | - |
-| institutions |  |
-| biggest_institution |  |
-| institution_similarity |  |
+| neumann_cultures | Neumann cultures |
+| biggest_neumann_culture | Neumann biggest culture |
+| neumann_full_sim | Full similarity |
+| neumann_pos_sim | Position similarity |
+| neumann_size_sim | Size similarity |
+| neumann_traits_sim | Traits similarity |
 
-
-| Column    | Corresponding [Event-related Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| Column    | Corresponding [Institutional measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
 | --------- | - |
-| alife |  |
-| foreign |  |
-| destroyed_institutions |  |
-| stateless |  |
-| apostates |  |
-| removed_institutions |  |
-| removed_traits |  |
-| converted_institutions |  |
-| converted_traits |  |
-| invaders |  |
-| casualties |  |
+| institutions | Institutions |
+| biggest_institution | Biggest institution |
+| institution_similarity | Institution similarity |
+
+| Column    | Corresponding [Event-related measurements](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) |
+| --------- | - |
+| alife | Alife |
+| foreign | Foreign |
+| destroyed_institutions | Destroyed Institutions |
+| stateless | Stateless |
+| apostates | Apostates |
+| removed_institutions | Removed institutions |
+| removed_traits | Removed traits |
+| converted_institutions | Converted institutions |
+| converted_traits | Converted traits |
+| invaders | Invaders |
+| casualties | Casualties |
