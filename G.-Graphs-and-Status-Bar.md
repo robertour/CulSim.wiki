@@ -4,7 +4,7 @@ The Graphs Panel and Status Bar display values of the responses variables. The G
 
 There are seven Graph Panels, each of them display up to 3 response variables, distinguised by 3 different colors: (1) blue, (2) red and (3) green.
 
-![Graph Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/)
+![Graph Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Graphs-graphs.png)
 
 The response variables are always normalized in order to be displayed in the same graph. The following list enumerate the graphs with the corresponding response variables that they display; the graph panel is identified by its title in the top of each graph. See [F. Response variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) for details of each of the response variable
 
@@ -22,8 +22,11 @@ Each graph panel also display the corresponding normalized values on the top-lef
 
 #### Stats Bar
 
-The Status Bar on the bottom display most of the initializaton parameters and response variables of the saved (first line indicated with `S:`) and current states (second line indicated with `C:`) of the simulation. Starting from the left, there is a lot of initials that need to be interpreted in order to understand which response variable it refers to.
+The Status Bar on the bottom display most of the initializaton parameters and response variables of the saved (first line indicated with `S:`) and current states (second line indicated with `C:`) of the simulation. 
 
+![Status Bar](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Graphs-StatusBar.png)
+
+Starting from the left, there is a lot of initials that need to be interpreted in order to understand which response variable it refers to.
 
 | Initials                  | Response Variable      |
 | ------------------------- | -----------------------|
