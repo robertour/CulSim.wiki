@@ -16,7 +16,7 @@ The response variables are always normalized in order to be displayed in the sam
 | *Culture's Sim* | Position Similarity         | Size Similarity          | Traits Similarity          |
 | *Neumann's Sim* | Neumann Position Similarity | Neumann Size Similarity  | Neumann Traits Similarity  |
 | *Institutions*  | Institutions                | Biggest Institution      | Institution Similarity     |
-| *Pixels*        | Alife                       | Foreign                  |                            |
+| *Traits*        | Alife                       | Foreign                  |                            |
 
 Each graph panel also display the corresponding normalized values on the top-left with the associated colors. If you hover over this values, a toolt tip text will display the response variables according to their colors.
 
