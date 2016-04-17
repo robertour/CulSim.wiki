@@ -1,6 +1,6 @@
 ### Single Events
 
-The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See *Institutions including homophily Axelrod (1997) - Ulloa(2016)* in [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**.
+The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See *Institutions including homophily Axelrod (1997) - Ulloa(2016)* in [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**. When the Execute Event Button ![Execute Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/arrow-right.png) is executed, the events are added to an internal queue of events that will be executed during the next checkpoint (See speed in [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
 
 ![Event Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventPanels.png)
 
