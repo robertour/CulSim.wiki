@@ -16,7 +16,47 @@ Apart from the results directory (and its internal structure), another directory
 
 When the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) or the [Command Line Interface](https://github.com/robertour/cultural-simulations/wiki/J.-Command-Line-Interface) are used to execute simulations from a results directory (e.g. to execute two different types of [Events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) in the same simulation state sets), then the input folder that contains the **`simulations`** folder becomes the workspace folder. From there, all the previous rules of the internarl structure remain valid.
 
-The following table shows the names of the column of the csv files, i.e. the result file and the files contained in the `progression` folder:
+The following tables shows the names of the column of the csv files, i.e. the result file and the files contained in the `progression` folder.
+
+##### Identifiers and timestamps:
+
+| Column    | Description |
+| --------- | - |
+| id        | Unique identifier for a simulation inside an experiment |
+| timestamp | The timestamp where this line was printed |
+| duration  | The diferrence between the current timestamp and when the experiment was started|
+
+###### Parameters of the simulation
+
+| type
+| initialization
+| iterations
+| checkpoint
+
+| rows
+| cols
+| radius
+| features
+| traits
+
+
+| mutation
+| selection_error	
+
+| institutional_influence
+| agent_loyalty
+| democracy
+| propaganda
+
+###### Counters of the simulation
+
+epoch
+generation
+iteration
+
+###### Response Variables
+
+energy	cultures	biggest_cluster	full_sim	pos_sim	siz_sim	bel_sim	neumann_cultures	biggest_neumann_culture	neumann_full_sim	neumann_pos_sim	neumann_siz_sim	neumann_bel_sim	institutions	biggest_institution	pixel_institution_similarity	alife	foreign	pixel_similarity	destroyed_institutions	stateless	apostates	removed_institutions	removed_traits	converted_institutions	converted_traits	invaders	casualties
 
 
 
