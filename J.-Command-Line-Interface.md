@@ -42,7 +42,7 @@ The `-id` parameter is optional; it sets a name for the results folder and final
 
 The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. What is important, is that the results folder contains a `simulations` directory, which has the saved states.
 
-The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events. The first letter(s) before the `@` indicates the event type according to the following table:
+The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events, that basically follows the format `Event_type@Distribution` for events that affect institutions or agents, and `P@parameter,value` for parameter change event. The first letter(s) before the `@` indicates the event type according to the following table:
 
 | Id | [Event](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
@@ -55,4 +55,20 @@ The `-evs` parameter indicates the events that will be executed in the provided 
 | `I` | Invastion |
 | `G` | Genocide |
 | `P` | Parameter Change Event |
+
+The part after the `@` defines a [distribution for events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) that affect agents or institutions. The table below explains the meaning of each parameter for each distribution (the first parameter identify the distribution, and the rests its parameters):
+
+| Parameters| [Distribution](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
+| --- | --- |
+| U,p | (U)niform distribution with probability p |
+| N,row,col,sd | (N)ormal distribution center at (row,col) with standard deviation sd  |
+| W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r |
+| R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
+
+For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of parameters that can be used instead of `iterations`.
+
+|  |  |
+
+
+
 
