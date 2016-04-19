@@ -73,7 +73,7 @@ For the **Parameter Change Event**, instead of a distribution, the part after th
 | `speed` | Speed |
 | `mutation` | Mutation |
 | `selection` | Selection error |
-| `influence` | Institutional Influence |
-| `loyalty` | Agent Loyalty |
+| `influence` | Institutional influence |
+| `loyalty` | Agent loyalty |
 | `democracy` | Democracy |
 | `propaganda` | Propaganda |
