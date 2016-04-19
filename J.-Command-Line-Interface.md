@@ -42,5 +42,17 @@ The `-id` parameter is optional; it sets a name for the results folder and final
 
 The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. What is important, is that the results folder contains a `simulations` directory, which has the saved states.
 
-The `-evs`
+The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events. The first letter(s) before the `@` indicates the event type according to the following table:
+
+| Id | [Event](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
+| --- | --- |
+| `A` | Apostasy |
+| `D` | Institutional destruction |
+| `RP` | Content removal (Partial) |
+| `RF` | Content removal (Full) |
+| `CP` | Conversion (Partial) |
+| `CF` | Conversion (Full) |
+| `I` | Invastion |
+| `G` | Genocide |
+| `P` | Parameter Change Event |
 
