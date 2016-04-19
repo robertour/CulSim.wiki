@@ -38,9 +38,9 @@ Here is an example of how to the effect of a (composed) event in the a simulatio
 
     ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -evs G@U,0.2 I@N,0.5,0.5,0.2 P@iterations,1000 
 
-The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that, instead of the current directory, they are stored inside the results folder (`-rd` parameter). If no `-id` is provided, `results` will be used by default.
+The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that, instead of the current directory, they are stored inside the results folder (see `-rd` parameter). If no `-id` is provided, `results` will be used by default.
 
-The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. What is important, is that the results folder contains a `simulations` directory, which has the saved states.
+The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. 
 
 The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events, that basically follows the format `Event_type@Distribution` for events that affect institutions or agents, and `P@parameter,value` for parameter change event. The first letter(s) before the `@` indicates the event type according to the following table:
 
