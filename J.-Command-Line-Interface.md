@@ -65,10 +65,15 @@ The part after the `@` defines a [distribution for events](https://github.com/ro
 | W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r |
 | R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
 
-For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of parameters that can be used instead of `iterations`.
+For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of arguments that can be used instead of `iterations`.
 
-|  |  |
-
-
-
-
+| Argument | [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
+| --- | --- |
+| `iterations` | Iterations |
+| `speed` | Speed |
+| `mutation` | Mutation |
+| `selection` | Selection error |
+| `influence` | Institutional Influence |
+| `loyalty` | Agent Loyalty |
+| `democracy` | Democracy |
+| `propaganda` | Propaganda |
