@@ -36,11 +36,13 @@ The `-ef` parameter indicates the csv file that contains the configurations of t
 
 Here is an example of how to the effect of a (composed) event in the a simulation set in Unix/Linux (for Windows, use `culsim.bat`):
 
-    ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -evs G@U,0.2 I@N,0.5,0.5,0.2 P@iterations,1000 
+    ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -r 1  -evs G@U,0.1 I@N,0.5,0.5,0.2 P@iterations,1000 
 
 The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that, instead of the current directory, they are stored inside the results folder (see `-rd` parameter). If no `-id` is provided, `results` will be used by default.
 
 The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. 
+
+The `-r` is optional; it indicates the number of repetions that the (simple or composed) event will be excuted in each simulation state. In this case, repetitions makes more sense when the events depend on a probabilistic distribution, e.g. a uniform distribution of the event, or there is an element of probability, e.g. when the (non-probabilistic) Neumann distribution has a center that is selected randomly, by using -1 in the rows and/or columns.
 
 The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events, that basically follows the format `Event_type@Distribution` for events that affect institutions or agents, and `P@parameter,value` for parameter change event. The first letter(s) before the `@` indicates the event type according to the following table:
 
@@ -61,8 +63,8 @@ The part after the `@` defines a [distribution for events](https://github.com/ro
 | Parameters| [Distribution](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
 | U,p | (U)niform distribution with probability p |
-| N,row,col,sd | (N)ormal distribution center at (row,col) with standard deviation sd  |
-| W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r |
+| N,row,col,sd | (N)ormal distribution center at (row,col) with standard deviation sd. The center can be chosen randomly by using -1 in the rows and/or columns.  |
+| W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r.  The center can be chosen randomly by using -1 in the rows and/or columns. |
 | R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
 
 For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of arguments that can be used instead of `iterations`.
