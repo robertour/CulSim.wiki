@@ -4,11 +4,11 @@ In order to use the command line, you have to open a terminar and go to the dire
 
 ##### 1. Testing convergence states of simulations (From a csv file):
 
-In order to test the convergen state of simulation configuration, you need to execute the following command:
+Here is an example of how to test the convergence state of different simulation configurations in Unix/Linux (for Windows, use `culsim.bat`):
 
-    ./culsim -id sample_experiment -ef sample.csv 
+    ./culsim.sh -id sample_experiment -ef sample.csv 
 
-The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that are stored in the workspace folder automatically created in the same directory that contains the `culsim.jar`.
+The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that are stored in the current directory; the directory were the command is executed. If no `-id` is provided, `results` will be used by default.
 
 The `-ef` parameter indicates the csv file that contains the configurations of the simulations that are going to be executed. The file `sample.csv` is provided in the same folder as an example (the two rows are equivalent except for the institutional influence), and here is a description of all its columns (parameters) of the simulation that corresponds to the [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) (with the exception of `REPETITIONS` that indicates the number of times the configuration will be repeated):
 
@@ -33,4 +33,14 @@ The `-ef` parameter indicates the csv file that contains the configurations of t
 | `PROPAGANDA` | Propaganda |
 
 ##### 2. Testing the effect of an event in simulation sets (From Results Folder):
+
+Here is an example of how to the effect of a (composed) event in the a simulation set in Unix/Linux (for Windows, use `culsim.bat`):
+
+    ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -evs G@U,0.2 I@N,0.5,0.5,0.2 P@iterations,1000 
+
+The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that, instead of the current directory, they are stored inside the results folder (`-rd` parameter). If no `-id` is provided, `results` will be used by default.
+
+The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. What is important, is that the results folder contains a `simulations` directory, which has the saved states.
+
+The `-evs`
 
