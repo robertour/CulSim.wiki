@@ -5,7 +5,7 @@
 
  2. Click the Play Button ![Play Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-start.png) and let it run until the simulation stops (or press the Stop Button ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png) to stop it if it is taking to long). The resulting cultures are displayed in the top-left colorful panel (Belief Spaces Panel) of the interface (for other panels and more details, please see Informational Space Panels). The response variables are displayed on the right Graph Panels (see Graph Panels for more information):
 
- ![Main](./screenshots/Quick-Starter-Stop.png)
+ ![Main](./img/Quick-Starter-Stop.png)
 
  3. Save the current state of the simulation by clicking on the Save State Button ![Save State](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png). From now on, you can resume the simulation from this state. You can also save this state as a file by clicking on `File -> Save Simulation State` and, of course, recover it (`File -> Load Simulation State`).
 
