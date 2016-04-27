@@ -6,7 +6,7 @@ As opposed to the [Command Line Interface](https://github.com/robertour/cultural
 
 Which is the ("average") final state (meassured in any [response variable](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) , e.g. **cultures**, i.e. cultural diversity) that is produced given one or several [initial configurations of the simulation](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)? The first tab (From Configuration Files) of the Batch Mode provides this functionality.
 
-![From Configuration Files (Batch Mode)](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/BatchMode-ConfFiles.png)
+![From Configuration Files (Batch Mode)](./img/BatchMode-ConfFiles.png)
 
 All we need to do is add the configuration files that we want to test with the Add Files button ![Add File](https://raw.githubusercontent.com/robertour/cultural-simulations/master/src/simulator/img/document-open.png). In order to create configuration files, please check [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters). Apart from configuration files you can also provide [saved simulation states files](https://github.com/robertour/cultural-simulations/wiki/C.-Control-the-simulation), but the simulation would not resume from the saved state; the file will only be used to read the parameters from it. You can restart the configuration file list with the Clear Button ![Clear Button](https://raw.githubusercontent.com/robertour/cultural-simulations/master/src/simulator/img/edit-clear-list.png).
 
@@ -16,7 +16,7 @@ Then, you should decide on the amount of times you want to repeat the simulation
 
 Let's assume that you would like to test the effect (meassured in any [response variable](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables), e.g. **traits similarity**) of a [simple or composed event](https://github.com/robertour/cultural-simulations/wiki/D.-Events) in the set of simulation states generated in the previous state. The second tab (From Results Folder) of the Batch Mode provides this functionality.
 
-![From Results Folder (Batch Mode)](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/BatchMode-ResultFolder.png)
+![From Results Folder (Batch Mode)](./img/BatchMode-ResultFolder.png)
 
 The input will be a [result folder](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files) of any previous experiment that you can choose with the Select button ![Select Button](https://raw.githubusercontent.com/robertour/cultural-simulations/master/src/simulator/img/document-open-folder.png). Usually the selected folder will be one generated with the first tab (From Configuration Files). This result folder contains the final states of the simulations that will be tested against a particular singular or composed [event] that was previously store in the main interface (See [4. Events](https://github.com/robertour/cultural-simulations/wiki/D.-Events)). 
 

@@ -17,11 +17,11 @@
 
  2. While running, introduce any of the Single Event Panels (see below) by clicking in the Execute Event Buttons ![Execute Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/arrow-right.png)
 
- ![Event Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/Quick-Starter-EventPanel.png)
+ ![Event Panel](./img/Quick-Starter-EventPanel.png)
 
  3. You can also execute Composed Events by using the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/arrow-right.png). The events will be added to the Event Set panel, and execute them alltogether with the respective Execute Composed Event Button ![Execute Composed Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/go-jump-locationbar.png) in the Event Set Panel. 
 
- ![Event Set](https://github.com/robertour/cultural-simulations/blob/master/wiki/Quick-Starter-EventSet.png)
+ ![Event Set](./img/Quick-Starter-EventSet.png)
 
  4. The Event Set Panel also allow you to Save Composed Events ![Save Composed Events](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-save.png) and Load Composed Events ![Load Composed Events](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-open.png), an important feature when it comes to run big experiments in Batch Mode (See Batch Mode). 
 
@@ -35,7 +35,7 @@
 
  3. Now click the Play Button ![Play Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-start.png), and wait some iterations; the iterations can be found in the progression bar, after the `@` you will find two numbers separated by a bar `|` (`@ E|I`): `E` refers to the Epoch (how many times the simulation state has been saved until this point of time) and `I` refers to the number of iterations. The response variables for the saved and current state are also displayed in this Status Bar, so you can compare values with the past. (See Graph Panels for more details). As an illustration, you can check the green line in the bottom-right graph that shows the similarity with the saved state. You can execute more events to see the effects on the similarity with the initial cultural state.
 
- ![Graph Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/Quick-Starter-Similarity.png)
+ ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
  4. Now, Stop the simulation ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png), and click again in the Reload State Button ![Reload State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png)
 

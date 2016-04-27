@@ -2,7 +2,7 @@
 
 The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See **Model** in [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**. When the Execute Event Button ![Execute Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/arrow-right.png) is executed, the events are added to an internal queue of events that will be executed during the next checkpoint (See speed in [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
 
-![Event Panels](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventPanels.png)
+![Event Panels](./img/Events-EventPanels.png)
 
 An event depend on a distribution that will select which agents or institutions in the grids will be affected (except for the **Parameter Change Event** that affects parameters of the simulation). The events can be configured with the Configure Button ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png) of each Event Panel (See Configure Events).  For now, it is easier if you just assume a uniform distribution of the event accross institutions or events. There are six event panels in total, although the first three panels group two similar types of events each.
 
@@ -34,11 +34,11 @@ An event depend on a distribution that will select which agents or institutions 
 
 The configuration of each event appears in blue letters in each Event Panel. 
 
-![Event Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventPanel.png)
+![Event Panel](./img/Events-EventPanel.png)
 
 This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
 
-![Event Distribution Panel](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-DistributionPanel.png)
+![Event Distribution Panel](./img/Events-DistributionPanel.png)
 
 Changing the configuration for an event consist (except for **Parameter Change Event**) in adjusting the distribution in which the event is allocated in the grid. In general, the distribution will indicate which agents or institutions are affected by the event. There are four types of distribution implemented, the first two are probabilistic and the last two are deterministic.
 
@@ -58,7 +58,7 @@ Changing the configuration for an event consist (except for **Parameter Change E
 
 A special case for the configuration of events is the **Parameter Change Event**. The configuration of this event consist in simply selecting the new parameters that we want apply to the simulation. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
 
-![Parameter Change Dialog](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-ParameterChangeDialog.png)
+![Parameter Change Dialog](./img/Events-ParameterChangeDialog.png)
 
 It is possible to change most of the parameters that were set in the initial parameters set up (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) except for those that involves changes in static data structures (arrays) such as the size of the grid, the cultural vector, or the neighbors. 
 
@@ -66,7 +66,7 @@ It is possible to change most of the parameters that were set in the initial par
 
 You can create combination of events with the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/list-add.png). The events are added in the Event Set:
 
-![Event Set](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Events-EventSet.png)
+![Event Set](./img/Events-EventSet.png)
 
 The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid. You can start a new event set by cleaning the list with the Clean Event Set Button ![Clean Event Set Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-clear-list.png)
 

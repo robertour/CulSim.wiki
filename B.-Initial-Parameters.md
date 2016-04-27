@@ -1,6 +1,6 @@
 In order to change the initial configuration of the simulation, you can click in `Simulation -> Parameters`, and adjust the parameters that are explained below the image:
 
-![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Parameters.png)
+![Initial Parameters](./img/Initial-Parameters.png)
 
 * **Model:** The selector allows you to select the basic model implementation that will be used in the simulation. There are 4 models available, the initial letters of the description is an identifier of the model (internally, the name of the class):
 
@@ -12,7 +12,7 @@ In order to change the initial configuration of the simulation, you can click in
 
   * *INST: Institutions including homophily Axelrod (1997) - Ulloa(2016)*: This implementation is based on the first; it cointains homophily, mutation and selection error, but also it introduces institutions. An institution can influence the agents that belong to it by making them keep the traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) introduces all the rules that this model includes.
 
-![Initial Parameters](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Initial-Table.png)
+![Initial Parameters](./img/Initial-Table.png)
 
 * **Controls:**
 

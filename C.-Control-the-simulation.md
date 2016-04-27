@@ -12,7 +12,7 @@ The progression of the simulation is not registered in each iteration, but durin
 
 The **Main Controls** of the simulation can be found in the top-left buttons of the interface.
 
-![Main Controls](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Control-Controls.png)
+![Main Controls](./img/Control-Controls.png)
 
 In this bar, you can Start ![Play Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-start.png), Pause ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png), Stop ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png), and Restart ![Restart Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-skip-backward.png) the simulation, save current state of the simulation ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png), and reload the saved state of the simulation ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png). This controls can also be found in the in the `Controls` menu.
 
@@ -40,7 +40,7 @@ Apart from saving and reloading a state on memory with the Save State ![Save Sta
 
 Below the Main Controls (figure above), there is the **Speed Bar**:
 
-![Speed Controller](https://raw.githubusercontent.com/robertour/cultural-simulations/master/wiki/Control-Speed.png)
+![Speed Controller](./img/Control-Speed.png)
 
 The Speed Bar will control the simulation speed by different mechanisms, e.g. reducing the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
 

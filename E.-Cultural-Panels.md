@@ -1,6 +1,6 @@
 The cultural panels show the progression of the cultures as the simulation advances. There is four panels in total, one representing the agents belief space, and the other three the institutions. The *Institutions including homophily Axelrod (1997) - Ulloa(2016)* model (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) is the only one that includes institutions, and therefore the only one that uses the four panels
 
-![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-CulturalPanels.png)
+![Cultural Panel](./img/CulturalPanels-CulturalPanels.png)
 
 * **Cultural Space (top-left)**: Each agent is represented in its corresponding location in the World (grid). The color of the agent reflects its cultural vector, that is picked up according to the trait values. The default number of features (6) and traits (15 + 1 foreigner triat) (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) have been selected in order to use the maximum spectrum of computer screen colors (i.e. 6 hexadecimal values), higher values might be missleading in terms of the shown colors. In general, they will provide an idea of the simulation state but the graph panels (See [Response Variables]()) are a more reliable way of supervising the sate.
 
@@ -12,4 +12,4 @@ The cultural panels show the progression of the cultures as the simulation advan
 
 The text panel below the cultural panels report on important ocurrences in the simulation, e.g. initializations, errors, final states, etc.
 
-![Cultural Panel](https://github.com/robertour/cultural-simulations/blob/master/wiki/CulturalPanels-Output.png)
+![Cultural Panel](./img/CulturalPanels-Output.png)
