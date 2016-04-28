@@ -1,10 +1,10 @@
 ### Single Events
 
-The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See **Model** in [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). A final type of event is applied directly to the parameters of the simulation, **Parameter Change Event**. When the Execute Event Button ![Execute Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/arrow-right.png) is executed, the events are added to an internal queue of events that will be executed during the next checkpoint (See speed in [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
+The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See **Model** in [Initial Parameters](./icons/arrow-right.png) is executed, the events are added to an internal queue of events that will be executed during the next checkpoint (See speed in [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
 
 ![Event Panels](./img/Events-EventPanels.png)
 
-An event depend on a distribution that will select which agents or institutions in the grids will be affected (except for the **Parameter Change Event** that affects parameters of the simulation). The events can be configured with the Configure Button ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png) of each Event Panel (See Configure Events).  For now, it is easier if you just assume a uniform distribution of the event accross institutions or events. There are six event panels in total, although the first three panels group two similar types of events each.
+An event depend on a distribution that will select which agents or institutions in the grids will be affected (except for the **Parameter Change Event** that affects parameters of the simulation). The events can be configured with the Configure Button ![Configure Event Button](./icons/configure.png) of each Event Panel (See Configure Events).  For now, it is easier if you just assume a uniform distribution of the event accross institutions or events. There are six event panels in total, although the first three panels group two similar types of events each.
 
 * **Institutional structure removal** groups two types of events that affects the associations between agents and institutions:
 
@@ -36,7 +36,7 @@ The configuration of each event appears in blue letters in each Event Panel.
 
 ![Event Panel](./img/Events-EventPanel.png)
 
-This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
+This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](./icons/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
 
 ![Event Distribution Panel](./img/Events-DistributionPanel.png)
 
@@ -64,10 +64,10 @@ It is possible to change most of the parameters that were set in the initial par
 
 ### Composed Events
 
-You can create combination of events with the Add Event Button ![Add Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/list-add.png). The events are added in the Event Set:
+You can create combination of events with the Add Event Button ![Add Event Button](./icons/list-add.png). The events are added in the Event Set:
 
 ![Event Set](./img/Events-EventSet.png)
 
-The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid. You can start a new event set by cleaning the list with the Clean Event Set Button ![Clean Event Set Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-clear-list.png)
+The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid. You can start a new event set by cleaning the list with the Clean Event Set Button ![Clean Event Set Button](./icons/edit-clear-list.png)
 
-The composed events can be saved or loaded to files with the ![Save Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-save.png) and ![Load Event Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/document-open.png). In this way, you can apply the same event to different simulation states or configurations. Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)
+The composed events can be saved or loaded to files with the ![Save Event Button](./icons/document-open.png). In this way, you can apply the same event to different simulation states or configurations. Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)

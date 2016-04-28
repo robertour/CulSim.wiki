@@ -6,7 +6,7 @@ The progression of the simulation is not registered in each iteration, but durin
  2. The response variables are sent to the [progression output file(s)](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)
  3. The [cultural panels](https://github.com/robertour/cultural-simulations/wiki/E.-Cultural-Panels) [graphs and status bar](https://github.com/robertour/cultural-simulations/wiki/G.-Graphs-and-Status-Bar) are updated with the current results
  4. The simulation checks for current queued [events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) and execute them, if any.
- 5. The simulation check if the simulation has been paused ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png) or stopped ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png) 
+ 5. The simulation check if the simulation has been paused ![Pause Button](./icons/media-playback-stop.png) 
 
 ### Main Controls
 
@@ -14,19 +14,19 @@ The **Main Controls** of the simulation can be found in the top-left buttons of 
 
 ![Main Controls](./img/Control-Controls.png)
 
-In this bar, you can Start ![Play Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-start.png), Pause ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png), Stop ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png), and Restart ![Restart Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-skip-backward.png) the simulation, save current state of the simulation ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png), and reload the saved state of the simulation ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png). This controls can also be found in the in the `Controls` menu.
+In this bar, you can Start ![Play Button](./icons/edit-undo.png). This controls can also be found in the in the `Controls` menu.
 
-The first four buttons are straight forward in the way they work. However, there are a few important things to consider regarding the Pause ![Pause Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-pause.png) and Stop ![Stop Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-stop.png) buttons:
+The first four buttons are straight forward in the way they work. However, there are a few important things to consider regarding the Pause ![Pause Button](./icons/media-playback-stop.png) buttons:
 
 * Their actions can take a little while to take effect because this actions are checked only on a checkpoint, so depending on the speed parameter (see below regarding the speed bar or [Setting Up Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Setting-Up-Initial-Parameters)) you will have to wait in order to pause or stop the simulation.
 
-* The main difference between pausing and stopping the simulation is that stopping will store the final file results. When the Play Button ![Play Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/media-playback-start.png) is pressed after stopping the simulation a new result folder will be generated in the workspace (See Output Files for details). Pause is non intrusive, it just freezes the simulation and shouldn't have any further implications. Visually, pausing and stopping don't show any difference except that pausing don't allow for saving or reloading simulation states.
+* The main difference between pausing and stopping the simulation is that stopping will store the final file results. When the Play Button ![Play Button](./icons/media-playback-start.png) is pressed after stopping the simulation a new result folder will be generated in the workspace (See Output Files for details). Pause is non intrusive, it just freezes the simulation and shouldn't have any further implications. Visually, pausing and stopping don't show any difference except that pausing don't allow for saving or reloading simulation states.
 
-The last two buttons are initially straightforward. The save current state button ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png) will keep a copy of the current simulation state, whereas the reload button ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png) will recover this state after resuming the progression. However, they also provide a subtle feature; the saved state will become the state against which the current state of the simulation is compared, e.g. to check for the similarity (See Response Variables). The response variables of both states, saved and current, are showed in the Status Bar on the bottom, whereas the graphs shows their progression.
+The last two buttons are initially straightforward. The save current state button ![Save State Button](./icons/edit-undo.png) will recover this state after resuming the progression. However, they also provide a subtle feature; the saved state will become the state against which the current state of the simulation is compared, e.g. to check for the similarity (See Response Variables). The response variables of both states, saved and current, are showed in the Status Bar on the bottom, whereas the graphs shows their progression.
 
 ### Simulation states files
 
-Apart from saving and reloading a state on memory with the Save State ![Save State Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/flag-yellow.png) and Reload ![Reload Button](https://github.com/robertour/cultural-simulations/blob/master/src/simulator/img/edit-undo.png) button, it is possible to save a state in a file with `File -> Save Simulation State` and `File -> Load Simulation State`. This can be useful for several things:
+Apart from saving and reloading a state on memory with the Save State ![Save State Button](./icons/edit-undo.png) button, it is possible to save a state in a file with `File -> Save Simulation State` and `File -> Load Simulation State`. This can be useful for several things:
 
  * It can be used as a more persistent way of saving and loading the simulation to compare different events (See Executing Events)
 
