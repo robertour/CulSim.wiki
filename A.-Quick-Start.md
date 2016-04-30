@@ -30,7 +30,7 @@
 
 ### Restore the simulation state, compare single event with initial saved state and compare two events:
 
-Restore simulation state:
+ **Restore simulation state:**
 
  1. Play the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png). 
 
@@ -38,7 +38,7 @@ Restore simulation state:
 
  3. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- Compare Single Event with Initial Saved State:
+ **Compare Single Event with Initial Saved State:**
 
  4. Execute the Single Event called **Genocide** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Genocide panel (second-last panel on the left hand side of the interface).
 
@@ -50,7 +50,7 @@ Restore simulation state:
 
  ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
-Compare two events:
+ **Compare two events:**
 
  8. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
