@@ -3,7 +3,7 @@
 
  1. Start the Cultural Simulator
 
- 2. Click the Play Button ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the Stop Button ![Stop Button](./icons/media-playback-stop.png) to stop it manually if it is taking to long). The resulting cultures are displayed in one of the four center squares of the interface, specifically in the top-left colorful panel (titled Cultural Space). For other panels and more details on the panels, please see the chapter on [Cultural Panels](./E.-Cultural-Panels). The response variables are displayed on the right hand side of the screen in the way of Graphs and Status Bars (titled Energy, Cultures etc). For information on this section of the interface, see the chapter on [Graphs and Status Bars](./G.-Graphs-and-Status-Bar):
+ 2. Click the **Play Button** ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the **Stop Button** ![Stop Button](./icons/media-playback-stop.png) to stop it manually if it is taking to long). The resulting cultures are displayed in one of the four center square **Panels** of the interface, specifically in the top-left colorful panel (titled **Cultural Space**). For other panels and more details on the panels, please see the chapter on [Cultural Panels](./E.-Cultural-Panels). The response variables are displayed on the right hand side of the screen in the way of **Graphs** and **Status Bars** (titled Energy, Cultures etc). For information on this section of the interface, see the chapter on [Graphs and Status Bars](./G.-Graphs-and-Status-Bar):
 
  ![Main](./img/Quick-Starter-Stop.png)
 
