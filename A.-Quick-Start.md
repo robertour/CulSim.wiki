@@ -38,7 +38,7 @@ Restore simulation state:
 
  3. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
-Compare Single Event with Initial Saved State:
+ Compare Single Event with Initial Saved State:
 
  4. Execute the Single Event called **Genocide** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Genocide panel (second-last panel on the left hand side of the interface).
 
