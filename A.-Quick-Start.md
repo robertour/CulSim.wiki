@@ -44,14 +44,16 @@
 
  5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Genocide Run** (started from the Saved State with Event Genocide) in the center **Panels** and the **Graphs and Status Bars**. 
 
- 6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects of those particular events on the similarity between initial state and new state.
+ 6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). 
+
+ 7. You can execute more events to see the effects of those particular events on the similarity between initial state and new state.
 
  ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
 **Compare two events:**
 
- 7. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
+ 8. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- 8. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
+ 9. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
 
- 9. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
+ 10. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
