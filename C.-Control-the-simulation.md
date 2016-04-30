@@ -46,16 +46,6 @@ Right below the Main Controls, you can find the **Speed Bar**:
 
 ![Speed Controller](./img/Control-Speed.png)
 
-The Speed Bar controls the simulation speed via reduction or increase of the frequency of updates on the screen. Lower values cause the simulation to run for a longer time span, as updates are provided more often. The value next to the Speed label (set at 100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
+The Speed Bar controls the simulation speed via reduction or increase of the frequency of updates on the screen. Lower values cause the simulation to run for a longer time span, as updates are provided more often. The value next to the Speed label (set at 100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Review Checkpoints [here](https://github.com/robertour/CulSim/wiki/C.-Control-the-simulation#checkpoints). 
 
-* Results are calculated from the current state of the simulation
-
-* The current response variables are sent to the results files (See Output Files)
-
-* The interface is updated with the current results
-
-* The simulation checks for current queued events and execute them, if any. 
-
-It is called speed because it affects how fast the simulation will take since the calculation of the results is costly. The events are calculted always in a checkpoint because, in this way, we can make sure they are visualized in the interface. This also affects the reactions to changes on the speed bar, i.e. when the bar is slided towards a different speed, it could take some time to update because the current checkpoint needs to finish in order to update the variable. The results on the results file for the current simulation (See Output) will also be affected because the current results are sent during checkpoints; basically the results would not be stored in regular intervales (in terms of number of iterations).
-
-
+Events are always added into the simulation at a checkpoint and visualized in the interface. When we change the speed via speed bar, updating the variable might take some time. The [results file](https://github.com/robertour/CulSim/wiki/H.-Output-Files) for the current simulation will also be affected because results are sent during checkpoints. Due to changes in speed, results will not be stored in regular intervals.
