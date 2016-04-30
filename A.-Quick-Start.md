@@ -50,7 +50,7 @@ Compare Single Event with Initial Saved State
 
 Compare two events:
 
- 6. Go back to your previously saved state, by pressing the **Reload Simulation Button** [Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
+ 6. Go back to your previously saved state, by pressing the **Reload Simulation Button** [Undo Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
  7. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
 
