@@ -30,7 +30,7 @@
 
 ### Restore the simulation state, compare single event with initial saved state and compare two events:
 
-Restore simulation state: 
+**Restore simulation state: **
 
  1. Play the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png). 
 
@@ -38,17 +38,17 @@ Restore simulation state:
 
  3. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
-Compare Single Event with Initial Saved State
+**Compare Single Event with Initial Saved State**
 
  4. Execute the Single Event called **Genocide** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Genocide panel (second-last panel on the left hand side of the interface).
 
- 5. Click the Play Button ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the Original Run (started from the Saved State, without Event) and the Genocide Run (started from the Saved State with Event Genocide) in the center Panels and the Graphs and Status Bars. 
+ 5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Genocide Run** (started from the Saved State with Event Genocide) in the center **Panels** and the **Graphs and Status Bars**. 
 
- 6. To compare the difference between the Saved State and the new state at any point following the Event, check the status bar (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects on the similarity with the initial cultural state.
+ 6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects on the similarity with the initial cultural state.
 
  ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
-Compare two events:
+**Compare two events:**
 
  6. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
