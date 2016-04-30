@@ -7,19 +7,19 @@
 
  ![Main](./img/Quick-Starter-Stop.png)
 
- 3. Save the current state of the simulation by clicking on the Save State Button ![Save State](./icons/flag-yellow.png). From now on, you can resume the simulation from this state. You can also save this state as a file by clicking on `File -> Save Simulation State` and, of course, recover it (`File -> Load Simulation State`).
+ 3. Save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). From now on, you can resume the simulation from this state. You can also **save this state as a file** by clicking on `File -> Save Simulation State` and, of course, recover it (`File -> Load Simulation State`).
 
- 4. The initial configuration of the simulation can be modified in `Simulation -> Parameters` (See [Setting Up Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Setting-Up-Initial-Parameters) for more details)
+ 4. The **initial configuration** of the simulation can be modified in `Simulation -> Parameters` (See [Initial Parameters](./B.-Initial-Parameters) for more details)
 
 ### Execute events in the simulation:
 
- 1. Let's continue the simulation by clicking on the Play Button ![Play Button](./icons/media-playback-start.png) again.
+ 1. Let's continue the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png) again.
 
- 2. While running, introduce any of the Single Event Panels (see below) by clicking in the Execute Event Buttons ![Execute Event Button](./icons/arrow-right.png)
+ 2. **Events** can be set and chosen on the left hand side of the interface. You can introduce any of the **Events** by itself from one of the panels (see the list below) by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png)
 
  ![Event Panel](./img/Quick-Starter-EventPanel.png)
 
- 3. You can also execute Composed Events by using the Add Event Button ![Add Event Button](./icons/go-jump-locationbar.png) in the Event Set Panel. 
+ 3. You can also execute multiple events at the same time by using the **Add Event Button** ![Add Event Button](./icons/go-jump-locationbar.png) to add the selected events to the **Event Set Panel** at the bottom left corner of the interface. 
 
  ![Event Set](./img/Quick-Starter-EventSet.png)
 
