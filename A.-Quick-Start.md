@@ -44,7 +44,7 @@
 
  5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Genocide Run** (started from the Saved State with Event Genocide) in the center **Panels** and the **Graphs and Status Bars**. 
 
- 6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects on the similarity with the initial cultural state.
+ 6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects of those particular events on the similarity between initial state and new state.
 
  ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
