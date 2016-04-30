@@ -56,4 +56,4 @@
 
  9. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
 
- 10. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
+ 10. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode).) You can also run bigger experiments in **remote machines** (See **[Command Line Interface]**(./J.-Command-Line-Interface)).
