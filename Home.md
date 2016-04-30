@@ -8,4 +8,4 @@ The Cultural Simulator no only including many of those parameters, but also diff
 
 Finally, the Cultural Simulator includes mechanisms to explore the resilience of convergence states (e.g. a cultural diverse state) that are called events. This events introduced (1) changes to the initial parameters of the simulation, or (2) dramatic situations that changes the the content of the agents and institutions. For example, a **genocide event** can kill a percentage of the population, or a **conversion event**can introduce foreigners traits to the institutions.
 
-Continue with the Quick Start and start trying your parameters!
+Continue with the [Quick Start](./A.-Quick-Start) and start trying your parameters!
