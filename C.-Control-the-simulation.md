@@ -1,28 +1,30 @@
-The simulation advances according to **iterations**. An iteration has passed when all agents have had on average on opportunity of interaction (i.e. of an agent transmitting a triat to another agent); there is as many opportunities of iterations as agents in the system in an iteration though not necessarily all agents receive an opportunity in each iteration because they are selected randomly. It is an opportunity of iteration because the select ageng might reject the interaction for several reasons, e.g. there was a selection error or the homophily wasn't enough (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
+The simulation advances in **iterations**. An iteration has passed when all agents have had on average one opportunity of interaction (i.e. an agent transmitting a trait to another agent). The number of opportunities to interact is the same as the number of agents in the system, however, not necessarily all agents receive an opportunity in each iteration, because agents are selected randomly for interaction. Additionally, agents might reject the interaction for several possible reasons outlined in the rules of each model (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)), which is why we call it a number of opportunities, and not a number of interactions, per iteration.
 
-The progression of the simulation is not registered in each iteration, but during the **checkpoints**. A checkpoint occurs each `s` iteration, the parameter `s` is called speed(See Speed Bar below and [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). During a checkpoint, all the following things occur:
+Progress of the simulation is not registered by iteration, instead, there are **checkpoints**. A checkpoint occurs per every `s` iterations. The parameter for `s` is [Speed](https://github.com/robertour/CulSim/wiki/C.-Control-the-simulation#controlling-the-speed). We have also covered how to set the value for Speed in the chapter on [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). 
 
- 1. [Response Variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) are calculated according to the current state of the simulation
- 2. The response variables are sent to the [progression output file(s)](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)
- 3. The [cultural panels](https://github.com/robertour/cultural-simulations/wiki/E.-Cultural-Panels) [graphs and status bar](https://github.com/robertour/cultural-simulations/wiki/G.-Graphs-and-Status-Bar) are updated with the current results
- 4. The simulation checks for current queued [events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) and execute them, if any.
- 5. The simulation check if the simulation has been paused ![Pause Button](./icons/media-playback-stop.png) 
+During a **Checkpoint**, all the following steps occur:
+
+ 1. **[Response Variables](./F.-Response-variables)** are calculated according to the current state of the simulation.
+ 2. Response variables are sent to the **[progression output file(s)](./H.-Output-Files)**.
+ 3. **[Cultural Panels](./E.-Cultural-Panels)**, **[Graphs and Status Bar](./G.-Graphs-and-Status-Bar)** are updated with the current results.
+ 4. The simulation checks for current queued [Events](./D.-Events) and executes them, if any.
+ 5. The simulation checks if the simulation has been paused via the Pause Button ![Pause Button](./icons/media-playback-pause.png) 
 
 ### Main Controls
 
-The **Main Controls** of the simulation can be found in the top-left buttons of the interface.
+The **Main Controls** of the simulation are in the top-left corner of the interface.  Controls can also be found in the in the `Controls` menu.
 
 ![Main Controls](./img/Control-Controls.png)
 
-In this bar, you can Start ![Play Button](./icons/edit-undo.png). This controls can also be found in the in the `Controls` menu.
+From this bar, you can start the simulation via the Play Button ![Play Button](./icons/media-playback-start.png) and stop it via the Stop Button ![Stop Button](./icons/media-playback-stop.png) or the Pause ![Pause Button](./icons/media-playback-pause.png). However, there are a few important things to consider when using the latter two:
 
-The first four buttons are straight forward in the way they work. However, there are a few important things to consider regarding the Pause ![Pause Button](./icons/media-playback-stop.png) buttons:
+* Their actions will take effect only at a checkpoint. Depending on the speed parameter, you might have to wait until their effects are processed.
 
-* Their actions can take a little while to take effect because this actions are checked only on a checkpoint, so depending on the speed parameter (see below regarding the speed bar or [Setting Up Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Setting-Up-Initial-Parameters)) you will have to wait in order to pause or stop the simulation.
+* The main difference between pausing and stopping the simulation is that stop will store final file results. When the Play Button ![Play Button](./icons/media-playback-start.png) is pressed after you have stopped the simulation, a new result folder will be generated in the workspace (See [Output Files](https://github.com/robertour/CulSim/wiki/H.-Output-Files) for details). Pause is non-intrusive. It freezes the simulation without further implications. Pausing also does not allow for saving or reloading simulation states. Visually, there is no difference between Pause and Stop.
 
-* The main difference between pausing and stopping the simulation is that stopping will store the final file results. When the Play Button ![Play Button](./icons/media-playback-start.png) is pressed after stopping the simulation a new result folder will be generated in the workspace (See Output Files for details). Pause is non intrusive, it just freezes the simulation and shouldn't have any further implications. Visually, pausing and stopping don't show any difference except that pausing don't allow for saving or reloading simulation states.
+The two last buttons (both yellow) in the main control area are straightforward. You can save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). You can also **save this state as a file** by clicking on `File -> Save Simulation State`. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`). 
 
-The last two buttons are initially straightforward. The save current state button ![Save State Button](./icons/edit-undo.png) will recover this state after resuming the progression. However, they also provide a subtle feature; the saved state will become the state against which the current state of the simulation is compared, e.g. to check for the similarity (See Response Variables). The response variables of both states, saved and current, are showed in the Status Bar on the bottom, whereas the graphs shows their progression.
+One use of these two buttons is that the Saved State can become the state against which the progressing state of the simulation is compared, for example to compare how similar the results of Saved State and Current State are at any given moment. You can read further on this topic in the chapter on [Response Variables(https://github.com/robertour/CulSim/wiki/F.-Response-variables). The response variables of both states, saved and current, can also be observed in the [Status Bar]{https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar) on the bottom of the interface (blue font), while the [Graphs](https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar) are useful to note visual changes in the progression.
 
 ### Simulation states files
 
