@@ -25,23 +25,29 @@
 
  ![Event Set](./img/Quick-Starter-EventSet.png)
 
- 5. The **Event Set Panel** also allows you to **Save Composed Events** ![Save Composed Events](./icons/document-open.png), an important feature when it comes to run big experiments in Batch Mode (See [Batch Mode](./I.-Batch-Mode)). 
+ 5. The **Event Set Panel** also allows you to **Save Composed Events** ![Save Composed Events](./icons/document-open.png), an important feature if you are running big experiments in Batch Mode (See [Batch Mode](./I.-Batch-Mode)). 
 
 
-### Restore the simulation state, and compare two events:
+### Restore the simulation state:
 
- 1. To go back to the state saved previously, then just Stop the simulation ![Stop Button](./icons/edit-undo.png) (or loading a previously saved file with `File -> Load Simulation State`).
+ 1. Play the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png). 
 
- 2. Click on the Execute Event Button ![Execute Event Button](./icons/arrow-right.png) of **Genocide**.
+ 2. Save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). You can also **save this state as a file** by clicking on `File -> Save Simulation State`.
 
- 3. Now click the Play Button ![Play Button](./icons/media-playback-start.png), and wait some iterations; the iterations can be found in the progression bar, after the `@` you will find two numbers separated by a bar `|` (`@ E|I`): `E` refers to the Epoch (how many times the simulation state has been saved until this point of time) and `I` refers to the number of iterations. The response variables for the saved and current state are also displayed in this Status Bar, so you can compare values with the past. (See Graph Panels for more details). As an illustration, you can check the green line in the bottom-right graph that shows the similarity with the saved state. You can execute more events to see the effects on the similarity with the initial cultural state.
+ 3. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** [Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
+
+### Compare Single Event with Intitial Saved State
+
+ 4. Execute the Single Event called **Genocide** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Genocide panel (second-last panel on the left hand side of the interface).
+
+ 5. Click the Play Button ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the Original Run (started from the Saved State, without Event) and the Genocide Run (started from the Saved State with Event Genocide) in the center Panels and the Graphs and Status Bars. As an illustration, see check the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state [Pixel Similarity](./F.-Response-variables#simulation-measurements). You can execute more events to see the effects on the similarity with the initial cultural state.
 
  ![Graph Panel](./img/Quick-Starter-Similarity.png)
 
- 4. Now, Stop the simulation ![Stop Button](./icons/edit-undo.png).
+### Compare two events
 
- 5.  Click on the Execute Event Buttons ![Execute Event Button](./icons/arrow-right.png) of **Invasion**.
+ 6. Go back to your previously saved state, by pressing the **Reload Simulation Button** [Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- 6. Repeat Step 3 trying to compare between the effects of **Genocide** and **Invasion** effects. If you notice any difference (or want to make sure a statistical difference would be small), you can use the Batch Mode (see Batch Mode) or run big experiments in remote machines  (See Text-line interface).
+ 7. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
 
-
+ 8. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
