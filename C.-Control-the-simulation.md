@@ -7,8 +7,8 @@ During a **Checkpoint**, all the following steps occur:
  1. **[Response Variables](./F.-Response-variables)** are calculated according to the current state of the simulation.
  2. Response variables are sent to the **[progression output file(s)](./H.-Output-Files)**.
  3. **[Cultural Panels](./E.-Cultural-Panels)**, **[Graphs and Status Bar](./G.-Graphs-and-Status-Bar)** are updated with the current results.
- 4. The simulation checks for current queued [Events](./D.-Events) and executes them, if any.
- 5. The simulation checks if the simulation has been paused via the Pause Button ![Pause Button](./icons/media-playback-pause.png) 
+ 4. The simulation checks for **current queued [Events](./D.-Events)** and executes them, if any.
+ 5. The simulation checks if the simulation has been paused via the **Pause Button ![Pause Button](./icons/media-playback-pause.png)**
 
 ### Main Controls
 
@@ -16,15 +16,15 @@ The **Main Controls** of the simulation are in the top-left corner of the interf
 
 ![Main Controls](./img/Control-Controls.png)
 
-From this bar, you can start the simulation via the Play Button ![Play Button](./icons/media-playback-start.png) and stop it via the Stop Button ![Stop Button](./icons/media-playback-stop.png) or the Pause ![Pause Button](./icons/media-playback-pause.png). However, there are a few important things to consider when using the latter two:
+From this bar, you can start the simulation via the **Play Button** ![Play Button](./icons/media-playback-start.png) and stop it via the **Stop Button** ![Stop Button](./icons/media-playback-stop.png) or the **Pause Button** ![Pause Button](./icons/media-playback-pause.png). However, there are a few important things to consider when using the latter two:
 
 * Their actions will take effect only at a checkpoint. Depending on the speed parameter, you might have to wait until their effects are processed.
 
-* The main difference between pausing and stopping the simulation is that stop will store final file results. When the Play Button ![Play Button](./icons/media-playback-start.png) is pressed after you have stopped the simulation, a new result folder will be generated in the workspace (See [Output Files](https://github.com/robertour/CulSim/wiki/H.-Output-Files) for details). Pause is non-intrusive. It freezes the simulation without further implications. Pausing also does not allow for saving or reloading simulation states. Visually, there is no difference between Pause and Stop.
+* The main difference between pausing and stopping the simulation is that stop will store final file results. When the Play Button ![Play Button](./icons/media-playback-start.png) is pressed after you have stopped the simulation, a new result folder will be generated in the workspace (see [Output Files](https://github.com/robertour/CulSim/wiki/H.-Output-Files) for details). Pause is non-intrusive. It freezes the simulation without further implications. Pausing also does not allow for saving or reloading simulation states. Visually, there is no difference between Pause and Stop.
 
-The two last buttons (both yellow) in the main control area are straightforward. You can save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). You can also **save this state as a file** by clicking on `File -> Save Simulation State`. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`). 
+The two last buttons (both yellow) in the main control area are straightforward. You can save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). You can also save this state as a file by clicking on `File -> Save Simulation State`. After the simulation runs for some iterations, you can go back to a previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`). 
 
-One use of these two buttons is that the Saved State can become the state against which the progressing state of the simulation is compared, for example to compare how similar the results of Saved State and Current State are at any given moment. You can read further on this topic in the chapter on [Response Variables(https://github.com/robertour/CulSim/wiki/F.-Response-variables). The response variables of both states, saved and current, can also be observed in the [Status Bar]{https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar) on the bottom of the interface (blue font), while the [Graphs](https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar) are useful to note visual changes in the progression.
+One use of these two buttons is that the Saved State can become the state against which the progressing state of the simulation is compared, for example to compare how similar the results of Saved State and Current State are at any given moment. You can read further on this topic in the chapter on [Response Variables](https://github.com/robertour/CulSim/wiki/F.-Response-variables). The response variables of both states, saved and current, can also be observed in the [Status Bar](https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar#stats-bar) on the bottom of the interface (blue font), while the [Graphs](https://github.com/robertour/CulSim/wiki/G.-Graphs-and-Status-Bar#graph-panels) are useful to note visual changes in the progression. A quick guide for this process is provided at the end of the [Quick Start](https://github.com/robertour/CulSim/wiki/A.-Quick-Start#restore-the-simulation-state-compare-single-event-with-initial-saved-state-and-compare-two-events) chapter.
 
 ### Simulation states files
 
