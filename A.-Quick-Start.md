@@ -30,7 +30,7 @@
 
 ### Restore the simulation state, compare single event with initial saved state and compare two events:
 
-**Restore simulation state: **
+**Restore simulation state:**
 
  1. Play the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png). 
 
@@ -50,8 +50,8 @@
 
 **Compare two events:**
 
- 6. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
+ 7. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- 7. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
+ 8. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
 
- 8. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
+ 9. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode). You can also run bigger experiments in remote machines (See [Command Line Interface](./J.-Command-Line-Interface)).
