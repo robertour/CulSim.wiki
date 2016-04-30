@@ -3,7 +3,7 @@
 
  1. Start the Cultural Simulator
 
- 2. Click the Play Button ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the Stop Button ![Stop Button](./icons/media-playback-stop.png) to stop it if it is taking to long). The resulting cultures are displayed in the top-left colorful panel (Belief Spaces Panel) of the interface (for other panels and more details, please see Informational Space Panels). The response variables are displayed on the right Graph Panels (see Graph Panels for more information):
+ 2. Click the Play Button ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the Stop Button ![Stop Button](./icons/media-playback-stop.png) to stop it manually if it is taking to long). The resulting cultures are displayed in the top-left colorful panel (Cultural Space) of the interface. For other panels and more details on the panels, please see [E. Cultural Panels](./E.-Cultural-Panels). The response variables are displayed on the right Graph Panels. For information on Graphs, see [Graphs and Status Bar](./G.-Graphs-and-Status-Bar) for more information):
 
  ![Main](./img/Quick-Starter-Stop.png)
 
