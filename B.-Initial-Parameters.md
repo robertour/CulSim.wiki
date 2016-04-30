@@ -22,7 +22,7 @@ In order to change the initial configuration of the simulation, you go to `Simul
 
  * **Speed**: Sets number of iterations that occur between **checkpoints**. Several important things happens during **checkpoints**: (1) Results are calculated from the current state of the simulation, (2) Current [response variables](./F.-Response-variables) are sent to the [result output files](./H.-Output-Files), (3) Interface is updated with the current results, and (4) Simulation checks for current queued events and executes them, if any. (It is called **speed** because it affects how fast the simulation will run, as calculation and output of results is costly. Events are always implemented at checkpoints to make sure they are visualized properly on the interface.)
 
- * **Buffer Size**: Controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but waiting times to check intermediate results in the files are slower. (Buffer size can be important when [Batch Mode](./I.-Batch-Mode) is executed.)
+ * **Buffer Size**: Controls the size of the file buffer sizes. A larger buffer size makes the simulation more efficient, but waiting times to check intermediate [results in output files](./H.-Output-Files) are slower. (Buffer size can be important when [Batch Mode](./I.-Batch-Mode) is executed.)
 
 * **World**: Sets informational space (vector sizes) of the model. These traits cannot be modified after Intitialization (See [Events](./D.-Events).)
 
