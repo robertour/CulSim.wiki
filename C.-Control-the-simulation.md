@@ -2,6 +2,8 @@ The simulation advances in **iterations**. An iteration has passed when all agen
 
 Progress of the simulation is not registered by iteration, instead, there are **checkpoints**. A checkpoint occurs per every `s` iterations. The parameter for `s` is [Speed](https://github.com/robertour/CulSim/wiki/C.-Control-the-simulation#controlling-the-speed). We have also covered how to set the value for Speed in the chapter on [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)). 
 
+### Checkpoints
+
 During a **Checkpoint**, all the following steps occur:
 
  1. **[Response Variables](./F.-Response-variables)** are calculated according to the current state of the simulation.
@@ -28,23 +30,23 @@ One use of these two buttons is that the Saved State can become the state agains
 
 ### Simulation states files
 
-Apart from saving and reloading a state on memory with the Save State ![Save State Button](./icons/edit-undo.png) button, it is possible to save a state in a file with `File -> Save Simulation State` and `File -> Load Simulation State`. This can be useful for several things:
+Apart from saving and reloading a state on memory with the **Save State Button** ![Save State](./icons/flag-yellow.png), it is possible to save a state in a file with `File -> Save Simulation State` and then recover it via `File -> Load Simulation State`. This can be useful for several things:
 
- * It can be used as a more persistent way of saving and loading the simulation to compare different events (See Executing Events)
+ * Multiple saved files can be stored and accessed successively to compare many different [Events](https://github.com/robertour/CulSim/wiki/D.-Events).
 
- * Different final states can be stored and then open on different instances of the program.
+ * It is possible to run multiple instances of the program, loading different files in each one.
 
- * Any stored state file can be open in the parameters dialog (See [Setting Up Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Setting-Up-Initial-Parameters))
+ * Saved State files can be opened in the parameters dialog (See [Setting Up Initial Parameters](https://github.com/robertour/CulSim/wiki/B.-Initial-Parameters)).
 
- * Any stored state file can be used to run simulation in the Batch Mode (See [Batch Mode]())
+ * Saved State files can be used to run simulations in [Batch Mode](https://github.com/robertour/CulSim/wiki/I.-Batch-Mode).
 
-### Controlling the speed
+### Controlling Speed
 
-Below the Main Controls (figure above), there is the **Speed Bar**:
+Right below the Main Controls, you can find the **Speed Bar**:
 
 ![Speed Controller](./img/Control-Speed.png)
 
-The Speed Bar will control the simulation speed by different mechanisms, e.g. reducing the frequency of updates in the screen: lower values causes the simulation to end later, but (and because) updates the simulation more often. The value next to the Speed label (100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
+The Speed Bar controls the simulation speed via reduction or increase of the frequency of updates on the screen. Lower values cause the simulation to run for a longer time span, as updates are provided more often. The value next to the Speed label (set at 100 in the above figure) shows how many iterations have to pass in order for a checkpoint to occur. Several important things happens during checkpoints: 
 
 * Results are calculated from the current state of the simulation
 
