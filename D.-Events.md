@@ -1,42 +1,44 @@
 ### Single Events
 
-The Event Panels control the events that can executed inside the simulation. Some events are applied to agents, and others to institutions. if any (See **Model** in [Initial Parameters](./icons/arrow-right.png) is executed, the events are added to an internal queue of events that will be executed during the next checkpoint (See speed in [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)).
+The Event panels control the events that can be executed inside the simulation. Some events are applied to agents, and others to institutions. Events, when initiated, are added to an internal queue and will be executed during the next [Checkpoint](https://github.com/robertour/CulSim/wiki/C.-Control-the-simulation#checkpoints).
 
 ![Event Panels](./img/Events-EventPanels.png)
 
-An event depend on a distribution that will select which agents or institutions in the grids will be affected (except for the **Parameter Change Event** that affects parameters of the simulation). The events can be configured with the Configure Button ![Configure Event Button](./icons/configure.png) of each Event Panel (See Configure Events).  For now, it is easier if you just assume a uniform distribution of the event accross institutions or events. There are six event panels in total, although the first three panels group two similar types of events each.
+Any event can be configured, i.e. various parameters can be set for it in order to affect only certain parts of the world or only certain agents. This is done with the Configure Button ![Configure Event Button](./icons/configure.png) of each individual Event panel and will be covered in depth in the [Configure Events](https://github.com/robertour/CulSim/wiki/D.-Events#configure-events) subsection of this chapter. For now, we will proceed working with a uniform distribution of the event's effects across all parameters. 
 
-* **Institutional structure removal** groups two types of events that affects the associations between agents and institutions:
+There are six event panels in total. Of these six, the first three (Institution-based Events) subdivide one more time into two types of events, which are of the same type and have therefore been grouped together. We will now cover all six in-depth:
 
- * **Apostasy**: A group of agents abandon their institution. Internally, this agents are assigned their own institution with empty traits. The distribution of the event affects the agents.
+* **Institutional structure removal** affects the associations between agents and institutions. There are two types:
 
- * **Destruction**: a group on institutions are destroyed, and the agents that belonged to them are assigned their own institution with empty traits. The distribution of the event affects the institutions.
+ * **Apostasy**: A number of agents abandon their institutions. Internally, these agents will now be assigned institutions with empty traits. A change in the distribution parameter of the event affects the agents.
 
-* **Institutional content removal** groups two types of events that removes traits in the institutions:
+ * **Destruction**: A number of institutions are destroyed. The agents that belonged to them are each assigned a new institution with empty traits. The change in the distribution parameter of the event affects the institutions.
 
- * **Partial**: Some traits are removed from a group of institutions. The distribution of the event affects the traits. When a **Non Probablistic Distribution** (see Configure Events Section) is used for this event, then there is no different between this event (**Partial**) and the next (**Full**).
+* **Institutional content removal** removes traits inside the institutions. Again, there are two types:
 
- * **Full**: All traits are removed from a group of institutions. The distribution of the event affects all the traits of the insitution.
+ * **Partial**: Some traits are removed from a number of institutions. A change in the distribution parameter of this event affects the institutions' traits. When a **Non Probablistic Distribution** (see [Configure Events Section](https://github.com/robertour/CulSim/wiki/D.-Events#configure-events)) is used for this event, then there is no difference between this event (**Partial**) and the next (**Full**).
 
-* **Institutional conversion** groups two types of events that instroduces foreigner (invader) traits in the institutions. This invader trait is new in the population and different from any of the existing traits at the beginning of the simulation:
+ * **Full**: All traits are removed from a number of institutions. A change in the distribution parameter of this event affects all the traits of the institutions.
 
- * **Partial**: Some traits from some institutions are converted towards a foreigner (invader) trait. The distribution of the event affects some traits of the institutions. When a **Non Probablistic Distribution** (see Configure Events Section) is used for this event, then there is no different between this event (**Partial**) and the next (**Full**).
+* **Institutional conversion** instroduces foreigner (invader) traits into institutions. This invader trait is new in the population and different from any of the previously existent traits. This event groups two types:
 
- * **Full**: All traits from some institutions are converted towards a foreigner (invader) trait. The distribution of the event affects all the traits of the institutions.
+ * **Partial**: Some traits from some institutions are converted into foreigner (invader) traits. A change in the distribution parameter of the event affects some traits of the institutions. When a **Non Probablistic Distribution** (see [Configure Events Section](https://github.com/robertour/CulSim/wiki/D.-Events#configure-events)) is used for this event, then there is no difference between this event (**Partial**) and the next (**Full**).
 
-* **Invasion**: A group of invaders (foreigners) agents is introduced into the simulation (in positions where are currently occupied by other agents). This group of foreigners contain only foreigner traits in their cultural vectors, and all of them belong to the same foreigner institution. The distribution of the event selects the agents that will be replaced by invaders.
+ * **Full**: All traits from some institutions are converted into foreigner (invader) traits. A change in the distribution parameter of the event affects all the traits of the institutions.
 
-* **Genocide**: A group of agents is killed in the population. To represent this, all traits of the simulation are replaces with a dead trait. The distribution of the event selects the agents that will be killed.
+* **Invasion**: A number of agents in the sense of invaders (foreigners) is introduced into the simulation. They enter into positions that were so far occupied by other agents. Foreigners have only foreigner traits in their cultural vectors, and all of them belong to the same foreigner institution. A change in the distribution parameter of this event affects the distribution of agents that will be replaced by invaders.
 
-* **Parameter Change Event**: This event doesn't affect agents or institutions directly. Instead, it can change many of the parameters of the simulation that were initially set in `Simulation -> Parameters`. (See Configure Events Section)
+* **Genocide**: A number of agents is killed within the current population. Internally, all traits of the simulation are replaces with a dead trait. A change in the distribution parameter of this event affects the distribution of agents to be killed.
+
+* **Parameter Change Event**: This event doesn't affect agents or institutions directly. Instead, with it, it is possible to change many of the parameters of the simulation that were initially set in `Simulation -> Parameters`. (see [Initial Parameters](https://github.com/robertour/CulSim/wiki/B.-Initial-Parameters)).
 
 ### Configure Events
 
-The configuration of each event appears in blue letters in each Event Panel. 
+The configuration of each event appears in blue font color in each Event Panel. 
 
 ![Event Panel](./img/Events-EventPanel.png)
 
-This configuration can be changed, by clicking in the Configure Event Button  ![Configure Event Button](./icons/configure.png). Each event that affects institutions or agent will have a corresponding Event Distribution Panel, in which the distribution is configured
+Clicking the Configure Event Button ![Configure Event Button](./icons/configure.png) opens the Configuration Distribution Panel, which enables you to change the parameters.
 
 ![Event Distribution Panel](./img/Events-DistributionPanel.png)
 
