@@ -42,34 +42,34 @@ Clicking the Configure Event Button ![Configure Event Button](./icons/configure.
 
 ![Event Distribution Panel](./img/Events-DistributionPanel.png)
 
-Changing the configuration for an event consist (except for **Parameter Change Event**) in adjusting the distribution in which the event is allocated in the grid. In general, the distribution will indicate which agents or institutions are affected by the event. There are four types of distribution implemented, the first two are probabilistic and the last two are deterministic.
+Changing the configuration for an event consist (except for **Parameter Change Event**) in adjusting the distribution allocated on the grid. In general, the distribution will indicate which agents or institutions are affected by the event. There are four types of distributions implemented. The first two are probabilistic and the latter two are deterministic.
 
-* **Probabilistic Distributions**: This distribution uses a probabilistic function to assign a probability to each agent or institution, this probability is used to decide whether the event affects that particular agent or institution. 
+* **Probabilistic Distributions**: These distributions use a probabilistic function to assign a probability to each agent or institution. This probability is used to decide whether the event affects that particular agent or institution. 
 
- * **Uniform Distribution**: It assignes the same probability to all agents are institutions. The only parameter in this distribution is the probability of an event occuring to an agent or insititution.
+ * **Uniform Distributions**: They assign the same probability to all agents or institutions. The only parameter in this distribution is the probability of an event occurring to an agent or institution.
 
- * **Aprox. Normal Distribution**: It assignes probabilities to each agent or institution according to the normal distribution. The agent in the center of the distribution receives a probability of 1.0, and the other agents receive a probability depending on the distance of this center. The first two parameters indicated in which row and column the distribution will be centered (use -1 to select the row and column randomly), and the third parameter the standard deviation to indicated how much the event spreads from its center.
+ * **Aprox. Normal Distributions**: They assign probabilities to each agent or institution according to the normal distribution. The agent in the center of the distribution receives a probability of 1.0, and the other agents receive a probability depending on the distance from this center. The first two parameters indicate in which row and column the distribution will be centered. You can use -1 to select the row and column randomly. The third parameter is the standard deviation, to indicated how much the event spreads from its center.
 
-* **Non Probabilistic Distributions**: This distributions select the agents or institution that will be affected by the event. The event will ocurr with probability 1.0 to the agents or institutions selected. When a Non Probabilistic Distribution is used for the **Institution Content Remove** and **Institution Conversion** then there is no difference between the **Partial** and **Full** version of their events. 
+* **Non Probabilistic Distributions**: These distributions select the specific agents or institutions that will be affected by the event. The event will occur with a probability of 1.0 to the agents or institutions selected. When a Non Probabilistic Distribution is used for the **Institution Content Remove** and **Institution Conversion** then there is no difference between the **Partial** and **Full** version of their events. 
 
- * **Neumann**: This distribution uses von Neuman neighborhoods of distance r to distribute the events to select the agents or institutions that will be affected by the event.  The first two parameters indicated in which row and column the neighborhood will be centered (use -1 to select the row and column randomly), and the third parameter indicate the radius of the neighborhood that indicate how long the event spreads from its center.
+ * **Neumann**: This distribution uses Von Neuman neighborhoods with a distance r to distribute the events, to select the agents or institutions that will be affected by the event. The first two parameters indicate in which row and column the neighborhood will be centered. Use -1 to select the row and column randomly. The third parameter indicates the radius of the neighborhood, i.e. how far the event spreads from its center.
 
- * **Rectangular**:  This distribution uses two coordinates (given in rows and colums) to define a rectangle in the grid. The institutions or agents that fall into this rectangle are the ones that will be affected by the event. The first two parameters indicate the first coordinate of the rectangle, and the last two parameters the second coordinate of the rectangle.
+ * **Rectangular**:  These distributions use two coordinates (by providing rows and colums) to define a rectangle on the grid. The institutions or agents that fall into this rectangle are the ones that will be affected by the event. The first two parameters indicate the first coordinate of the rectangle, and the last two parameters the second coordinate of the rectangle.
 
 #### Parameter Change Event
 
-A special case for the configuration of events is the **Parameter Change Event**. The configuration of this event consist in simply selecting the new parameters that we want apply to the simulation. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
+A special case for the configuration of events is the **Parameter Change Event**. Select new parameters that you want apply to the simulation here. When the Configure Event button ![Configure Event Button]() for this event is pressed, the following dialog is shown:
 
 ![Parameter Change Dialog](./img/Events-ParameterChangeDialog.png)
 
-It is possible to change most of the parameters that were set in the initial parameters set up (See [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)) except for those that involves changes in static data structures (arrays) such as the size of the grid, the cultural vector, or the neighbors. 
+It is possible to change most of the parameters that were set in the [Initial Parameter Setup](https://github.com/robertour/CulSim/wiki/B.-Initial-Parameters), except those that involve changes in static data structures (arrays) such as the size of the grid, the cultural vector, or the neighbors. 
 
 ### Composed Events
 
-You can create combination of events with the Add Event Button ![Add Event Button](./icons/list-add.png). The events are added in the Event Set:
+You can create combinations of events with the Add Event Button ![Add Event Button](./icons/list-add.png). The events are added to the Event Set:
 
 ![Event Set](./img/Events-EventSet.png)
 
-The order in which the events are added sometimes matters, for example, a genocide after an invasion will kill some of the invaders, but this would no happen if the invasion comes after the genocide. It is also posible to add two events of the same type. This is useful to, for example, simulate an invasion occuring on two different locations of the grid. You can start a new event set by cleaning the list with the Clean Event Set Button ![Clean Event Set Button](./icons/edit-clear-list.png)
+The order in which the events are added matters. For example, a genocide after an invasion will kill some of the invaders, but this would not happen if the invasion came after the genocide. It is also possible to add two events of the same type. This is useful, for example to simulate an invasion occurring at two different locations of the grid. You can start a new event set by cleaning the list with the ***Clean Event Set Button*** ![Clean Event Set Button](./icons/edit-clear-list.png).
 
-The composed events can be saved or loaded to files with the ![Save Event Button](./icons/document-open.png). In this way, you can apply the same event to different simulation states or configurations. Moreover, saved events are essential when it becomes to the use of the Batch Mode (See Batch Mode)
+The composed events can be saved or loaded to files with the ***Save Event Button*** ![Save Event Button](./icons/document-open.png). You can apply the same event to different simulation states or configurations. Moreover, saved events are essential when using [Batch Mode](https://github.com/robertour/CulSim/wiki/I.-Batch-Mode).
