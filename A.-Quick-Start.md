@@ -3,7 +3,7 @@
 
  1. Start the Cultural Simulator.
 
- 2. Click the **Play Button** ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the **Stop Button** ![Stop Button](./icons/media-playback-stop.png) to stop it manually if it is taking to long). The resulting cultures are displayed in one of the four center square **Panels** of the interface, specifically in the top-left colorful panel (titled **Cultural Space**). For other panels and more details on the panels, please see the chapter on [Cultural Panels](./E.-Cultural-Panels). The response variables are displayed on the right hand side of the screen in the way of **Graphs** and **Status Bars** (titled Energy, Cultures etc). For information on this section of the interface, see the chapter on [Graphs and Status Bars](./G.-Graphs-and-Status-Bar):
+ 2. Click the **Play Button** ![Play Button](./icons/media-playback-start.png) and let it run until the simulation stops (or press the **Stop Button** ![Stop Button](./icons/media-playback-stop.png) to stop it manually if it is taking to long). The resulting cultures are displayed in one of the four center square **Panels** of the interface, specifically in the top-left colorful panel (titled **Cultural Space**). For other panels and more details on the panels, please see the chapter on [Cultural Panels](./E.-Cultural-Panels). The response variables are displayed on the right hand side of the screen in the way of **Graphs** (titled Energy, Cultures etc) and the and **Status Bar** at the bottom of the interface. For information on this section of the interface, see the chapter on [Graphs and Status Bar](./G.-Graphs-and-Status-Bar):
 
  ![Main](./img/Quick-Starter-Stop.png)
 
@@ -15,13 +15,13 @@
 
  1. Let's continue the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png) again.
 
- 2. **Events** can be set and chosen on the left hand side of the interface. You can introduce any of the events by itself (as a **Single Event**) from one of the panels (see the list below) by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png).
+ 2. **Events** can be chosen and set on the left hand side of the interface. You can introduce any of the events by itself as a **Single Event** (see the list below) by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png).
 
- 3. **Single Events** can be configured by clicking in the **Configure Event Button** ![Configure Event Button](./icons/configure.png). For more details, see the chapter on [Events](./D.-Events).
+ 3. **Single Events** can be configured by clicking the **Configure Event Button** ![Configure Event Button](./icons/configure.png). For more details, see the chapter on [Events](./D.-Events).
 
  ![Event Panel](./img/Quick-Starter-EventPanel.png)
 
- 4. You can also execute multiple events at the same time by using the **Add Event Button** ![Add Event Button](./icons/go-jump-locationbar.png) to add the selected events to the **Event Set Panel** at the bottom left corner of the interface. 
+ 4. You can also execute multiple events at the same time by using the **Add Event Button** ![Add Event Button](./icons/go-jump-locationbar.png) to add the selected events to the **Event Set Panel** in the bottom left corner of the interface. 
 
  ![Event Set](./img/Quick-Starter-EventSet.png)
 
@@ -42,7 +42,7 @@
 
  4. Execute the Single Event called **Genocide** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Genocide panel (second-last panel on the left hand side of the interface).
 
- 5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Genocide Run** (started from the Saved State with Event Genocide) in the center **Panels** and the **Graphs and Status Bars**. 
+ 5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Genocide Run** (started from the Saved State with Event Genocide) in the center **Panels** and the **Graphs** and the **Status Bar**. 
 
  6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). 
 
@@ -54,6 +54,6 @@
 
  8. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- 9. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png), for example the one called **Invasion**.
+ 9. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) for example the one called **Invasion**.
 
- 10. Visually compare between the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode).) You can also run bigger experiments in **remote machines** (See **[Command Line Interface](./J.-Command-Line-Interface)**).
+ 10. Visually compare the effects that executing **Genocide** and executing **Invasion** had on the panels and graph outputs. If you notice differences (or want to test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode).) You can also run bigger experiments in **remote machines** (See **[Command Line Interface](./J.-Command-Line-Interface)**).
