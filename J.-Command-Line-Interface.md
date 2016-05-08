@@ -1,16 +1,16 @@
-The command line offers the same functionality that the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), but it is meant to be used in servers without any graphical user interface, or just those who prefer the keyboard over clicking. Once the learning curve is over, it is just the fastest way to interact with the Cultural Simulator. It is also more flexible than the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode) as the user doesn't need to create the configuration files (instead the main input is a csv file or [results folder](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)), or event files (instead the languange are parsed from the parameters in the command line).
+The command line offers the same functionality as the [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), but is meant to be used with servers and without a graphical user interface. It might also be preferred by individuals who prefer the keyboard over the mouse. After the introductory learning phase with the GUI, the command line is the fastest way to interact with the Cultural Simulator. It is also more flexible than [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), as creating configuration files is not necessary. Instead, the main input is a csv file, a [results folder](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)), or event files (and the language is parsed from the parameters in the command line).
 
-In order to use the command line, you have to open a terminar and go to the directory that contains the `culsim.jar`, a Java executable. You can execute this file directly with `java -jar culsim.jar $ARGS`, but you will also find two executables, `culsim.bat` for Windows and `culsim.sh` for Unix/Linux (and iOS but not tested). If no arguments (`$ARGS`) are provided, then the Graphical User Interface will appear. As with the  [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), the are two general tests that can be performed with the Command Line:
+In order to use the command line, you open a terminal and go to the directory on your computer that contains the `culsim.jar`, a Java executable. You can execute this file directly with `java -jar culsim.jar $ARGS`, but you will also find two executables, `culsim.bat` for Windows and `culsim.sh` for Unix/Linux (and iOS - note that this is not tested). If no arguments (`$ARGS`) are provided, then the Graphical User Interface will appear. As with [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), the are two general tests that can be performed with the Command Line:
 
-##### 1. Testing convergence states of simulations (From a csv file):
+##### 1. Testing convergence states of simulations (from a csv file):
 
 Here is an example of how to test the convergence state of different simulation configurations in Unix/Linux (for Windows, use `culsim.bat`):
 
     ./culsim.sh -id sample_experiment -ef sample.csv 
 
-The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that are stored in the current directory; the directory were the command is executed. If no `-id` is provided, `results` will be used by default.
+The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that are stored in the current directory; the directory where the command is executed. If no `-id` is provided, `results` will be used by default.
 
-The `-ef` parameter indicates the csv file that contains the configurations of the simulations that are going to be executed. The file `sample.csv` is provided in the same folder as an example (the two rows are equivalent except for the institutional influence), and here is a description of all its columns (parameters) of the simulation that corresponds to the [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) (with the exception of `REPETITIONS` that indicates the number of times the configuration will be repeated):
+The `-ef` parameter indicates the csv file that contains the configurations of the simulations that are going to be executed. The file `sample.csv` is provided in the same folder as an example (the two rows are equivalent except for the institutional influence). Here is a description of all columns (parameters) of the simulation, corresponding to the [Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) (with the exception of `REPETITIONS`, which indicate the number of times the configuration will be repeated):
 
 | CSV Column| [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
 | --- | --- |
@@ -32,19 +32,19 @@ The `-ef` parameter indicates the csv file that contains the configurations of t
 | `DEMOCRACY` | Democracy |
 | `PROPAGANDA` | Propaganda |
 
-##### 2. Testing the effect of an event in simulation sets (From Results Folder):
+##### 2. Testing the effect of an event in simulation sets (from Results Folder):
 
-Here is an example of how to the effect of a (composed) event in the a simulation set in Unix/Linux (for Windows, use `culsim.bat`):
+Here is an example of a (composed) event in the simulation, set in Unix/Linux (for Windows, use `culsim.bat`):
 
     ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -r 1  -evs G@U,0.1 I@N,0.5,0.5,0.2 P@iterations,1000 
 
-The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)) that, instead of the current directory, they are stored inside the results folder (see `-rd` parameter). If no `-id` is provided, `results` will be used by default.
+The `-id` parameter is optional; it sets a name for the results folder and final results file (See [H. Output Files](https://github.com/robertour/cultural-simulations/wiki/H.-Output-Files)), so that, instead of the current directory, they are stored inside the results folder (see `-rd` parameter). If no `-id` is provided, `results` will be used by default.
 
-The `-rd` parameter indicates the results directory that will be used to tests the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same id, i.e. `sample_experiment`. 
+The `-rd` parameter indicates the results directory that will be used to test the (simple or composed) event. In this case we are assuming that you executed the previous step with the example, and that you keep the same ID, i.e. `sample_experiment`. 
 
-The `-r` is optional; it indicates the number of repetions that the (simple or composed) event will be excuted in each simulation state. In this case, repetitions makes more sense when the events depend on a probabilistic distribution, e.g. a uniform distribution of the event, or there is an element of probability, e.g. when the (non-probabilistic) Neumann distribution has a center that is selected randomly, by using -1 in the rows and/or columns.
+The `-r` is optional; it indicates the number of times the (simple or composed) event will be executed, for each simulation state (repetitions). Repetitions make more sense when the events depend on a probabilistic distribution, e.g. a uniform distribution of the event, or there is an element of probability, e.g. when the (non-probabilistic) Neumann distribution has a center that is selected randomly, by using -1 in the rows and/or columns.
 
-The `-evs` parameter indicates the events that will be executed in the provided simulation sets. A special syntaxis (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events, that basically follows the format `Event_type@Distribution` for events that affect institutions or agents, and `P@parameter,value` for parameter change event. The first letter(s) before the `@` indicates the event type according to the following table:
+The `-evs` parameter indicates the events which will be executed in the provided simulation sets. A special syntax (instead of [events files](https://github.com/robertour/cultural-simulations/wiki/D.-Events)) has been provided to define events. It basically follows the format `Event_type@Distribution` for events that affect institutions or agents, and `P@parameter,value` for parameter change event. The first letter(s) before the `@` indicates the event type according to the following table:
 
 | Id | [Event](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
@@ -58,7 +58,7 @@ The `-evs` parameter indicates the events that will be executed in the provided 
 | `G` | Genocide |
 | `P` | Parameter Change Event |
 
-The part after the `@` defines a [distribution for events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) that affect agents or institutions. The table below explains the meaning of each parameter for each distribution (the first parameter identify the distribution, and the rests its parameters):
+The part after the `@` defines a [distribution for events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) that affect agents or institutions. The table below explains the meaning of each parameter for each distribution (the first parameter identifies the distribution, and the rest its parameters):
 
 | Parameters| [Distribution](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
@@ -67,7 +67,7 @@ The part after the `@` defines a [distribution for events](https://github.com/ro
 | W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r.  The center can be chosen randomly by using -1 in the rows and/or columns. |
 | R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
 
-For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of arguments that can be used instead of `iterations`.
+For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected, and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of arguments that can be used instead of `iterations`.
 
 | Argument | [Parameter](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
 | --- | --- |
