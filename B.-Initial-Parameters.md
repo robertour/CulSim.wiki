@@ -1,16 +1,16 @@
-In order to change the initial configuration of the simulation, you go to `Simulation -> Parameters`, and adjust the parameters. Explanations for each parameter are given in this chapter, below the image:
+In order to change the initial configuration of the simulation, you go to `Simulation -> Parameters`, and adjust the parameters. Explanations for each parameter are given in this chapter, below the example image.
 
 ![Initial Parameters](./img/Initial-Parameters.png)
 
-* **Model:** This drop-down button gives you multiple options for basic model implementation for the simulation. Four models are available in this version. Identifiers of the models (internally, the name of the class), are the initial letters of the descriptions:
+* **Model:** This drop-down menu gives you multiple options for basic model implementation for the simulation. Four models are available in this version. Identifiers of the models (internally, the name of the class), are the initial letters of the descriptions:
 
-  * *E1: **Homophily** (based on Axelrod, 1997), also includes **mutation** and **selection error** from Experiment 1 in Flache (2011):* This implementation is based on Axelrod (1997). Homophily, the principle that "like attracts like", is used to decide whether an agent can influence another agent. This model also includes two noise sources: mutation, where individual traits can change randomly (Klemm, 2003), and selection error, where individuals make a judgment error regarding the homophily of their neighbors (Flache, 2011). This model is equivalent to the model used in Experiment 1 of Flache (2011).
+  * *E1: **Homophily** (based on Axelrod, 1997), also includes **mutation** and **selection error** from Experiment 1 in Flache (2011): This implementation is based on Axelrod (1997). Homophily, the principle that "like attracts like", is used to decide whether an agent can influence another agent. This model also includes two noise sources: mutation, where individual traits can change randomly (Klemm, 2003), and selection error, where individuals make a judgment error regarding the homophily of their neighbors (Flache, 2011). This model is equivalent to the model used in Experiment 1 of Flache (2011).
 
-  * *E2: **Multilateral social influence without homophily** - based on Experiment 2, Flache (2011)*: This implementation includes multilateral social influence, such that interactions can occur between multiple agents at the same time instead of in dyadic formation where only two agents can interact with each other at one time. This implementation does not consider homophily. **Mutation** and **selection error** are included as in E1.
+  * *E2: **Multilateral social influence without homophily** - based on Experiment 2, Flache (2011): This implementation includes multilateral social influence, such that interactions can occur between multiple agents at the same time instead of in dyadic formation where only two agents can interact with each other at one time. This implementation does not consider homophily. **Mutation** and **selection error** are included as in E1.
 
-  * *E3: **Multilateral social influence with homophily** - based on Experiment 3, Flache(2011)*: This implementation is equivalent to E2, and includes homophily as presented in E1.
+  * *E3: **Multilateral social influence with homophily** - based on Experiment 3, Flache (2011): This implementation is equivalent to E2, but also includes homophily as presented in E1.
 
-  * *INST: **Institutions with homophily** based on Axelrod (1997) and Ulloa(2016)*: This implementation is based on E1, and thus includes **homophily**, **mutation** and **selection error**. It additionally introduces **institutions**. An institution can influence agents that belong to it by making them adopt or keep traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) presents all rules inherent in this model.
+  * *INST: **Institutions with homophily** based on Axelrod (1997) and Ulloa (2016): This implementation is based on E1, and thus includes **homophily**, **mutation** and **selection error**. It additionally introduces **institutions**. An institution can influence agents that belong to it by making them adopt or keep traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) presents all rules inherent in this model.
 
 ![Initial Parameters](./img/Initial-Table.png)
 
@@ -30,7 +30,7 @@ In order to change the initial configuration of the simulation, you go to `Simul
 
  * **Cols**: Number of columns of the world grid.
 
- * **Radius**: The radius of the (Von Neumann neighborhood)[https://en.wikipedia.org/wiki/Von_Neumann_neighborhood], also known as the Manhattan distance. A Von Neumann neighborhood of radius 6 can be seen here:
+ * **Radius**: The radius of the !(Von Neumann neighborhood)[https://en.wikipedia.org/wiki/Von_Neumann_neighborhood], also known as the Manhattan distance. A Von Neumann neighborhood of radius 6 can be seen here:
 
  ![Von Neumann neighborhood](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0153334.g001)
 
