@@ -2,11 +2,11 @@ The Graphs Panel and Status Bar display values of the responses variables. The G
 
 #### Graph Panels
 
-There are seven Graph Panels, each of them display up to 3 response variables, distinguised by 3 different colors: (1) blue, (2) red and (3) green.
+There are seven Graph Panels, each of them display up to 3 response variables, represented by 3 different colors: (1) blue, (2) red and (3) green.
 
 ![Graph Panels](./img/Graphs-graphs.png)
 
-The response variables are always normalized in order to be displayed in the same graph. The following list enumerate the graphs with the corresponding response variables that they display; the graph panel is identified by its title in the top of each graph. See [F. Response variables](https://github.com/robertour/cultural-simulations/wiki/F.-Response-variables) for details of each of the response variable
+The response variables are always normalized in order to be comparable within the same graph. The following list gives an overview over the graphs with the corresponding response variables that they display; the graph panel is identified by its title above each graph. See [F. Response variables](https://github.com/robertour/CulSim/wiki/F.-Response-variables) for details about each of the response variable
 
 | Graph Title     | Blue                        | Red                      | Green                      |
 | --------------- |:---------------------------:|:------------------------:|:--------------------------:|
@@ -18,15 +18,15 @@ The response variables are always normalized in order to be displayed in the sam
 | *Institutions*  | Institutions                | Biggest Institution      | Institution Similarity     |
 | *Traits*        | Alife                       | Foreign                  |                            |
 
-Each graph panel also display the corresponding normalized values on the top-left with the associated colors. If you hover over this values, a toolt tip text will display the response variables according to their colors.
+Each graph panel also displays the corresponding normalized values on the top-right (in the same color as the display lines that are associated with them). If you hover over these values, a tooltip text will display the response variable name according to its color.
 
 #### Stats Bar
 
-The Status Bar on the bottom display most of the initializaton parameters and response variables of the saved (first line indicated with `S:`) and current states (second line indicated with `C:`) of the simulation. 
+The Status Bar on the bottom displays most of the initialization parameters and response variables of the saved (first line indicated with `S:`) and current states (second line indicated with `C:`) of the simulation. 
 
 ![Status Bar](./img/Graphs-StatusBar.png)
 
-Starting from the left, there is a lot of initials that need to be interpreted in order to understand which response variable it refers to.
+Starting from the left, initials are provided that refer to response variables. The following table gives an overview:
 
 | Initials                  | Response Variable      |
 | ------------------------- | -----------------------|
@@ -46,4 +46,4 @@ Starting from the left, there is a lot of initials that need to be interpreted i
 | `Inst.:#/#/#`             | Institutions / Biggest institution / Institution similarity |
 | `Traits: #/#`             | Foreigners / Alife |
 
-A tool tip text is also provided for a reminder of the parameter and response variable names. 
+A tooltip text is also provided and serves as a reminder of the parameter names and response variable names. 
