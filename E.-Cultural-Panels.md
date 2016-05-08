@@ -8,8 +8,8 @@ The cultural panels show the progression and distribution of cultures as the sim
 
 * **Institutions**: This panel shows every institution's "location" as an average position of all the agents that belong to it, i.e. the "center". Internally, institutions don't have a pre-defined "location". Additionally, each location dot is also denoted by the color associated to the institutional cultural vector.
 
-* **Existent Institutions**: This panel shows only the location of the existent institutions, and changes the color to white. This panel is a visualization help to spot institutions that have been assigned a darker color that might be hard to see on the black background of the panel. **Existent Institutions** panel makes it easier to detect those institutions.
+* **Existent Institutions**: This panel shows only the location of the existent institutions, and changes the color to white. This panel is a visualization help to spot institutions that have been assigned a darker color that might be hard to see on the black background of the panel. The Existent Institutions panel makes it easier to detect those institutions.
 
-There is also a text panel below the cultural panels. This panel (shown below) reports important occurrences in the simulation, e.g. initializations, errors, final states, etc.
+There is also a **Output text panel** below the cultural panels. This panel (shown below) reports important occurrences in the simulation, e.g. initializations, errors, final states, etc.
 
 ![Cultural Panel](./img/CulturalPanels-Output.png)
