@@ -30,7 +30,7 @@ In order to change the initial configuration of the simulation, you go to `Simul
 
  * **Cols**: Number of columns of the world grid.
 
- * **Radius**: The radius of the !(Von Neumann neighborhood)[https://en.wikipedia.org/wiki/Von_Neumann_neighborhood], also known as the Manhattan distance. A Von Neumann neighborhood of radius 6 can be seen here:
+ * **Radius**: The radius of the [Von Neumann neighborhood](https://en.wikipedia.org/wiki/Von_Neumann_neighborhood), also known as the Manhattan distance. A Von Neumann neighborhood of radius 6 can be seen here:
 
  ![Von Neumann neighborhood](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0153334.g001)
 
