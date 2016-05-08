@@ -65,7 +65,7 @@ The following tables show the names of the columns of the csv files (the result 
 
 ###### Cultural measurements
 
-| Column    | [Cultural meassurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#cultural-measurements) |
+| Column    | [Cultural measurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#cultural-measurements) |
 | --------- | --- |
 | `cultures` | Cultures |
 | `biggest_culture` | Biggest Culture |
@@ -76,7 +76,7 @@ The following tables show the names of the columns of the csv files (the result 
 
 ###### Von Neumann cultural measurements
 
-| Column    | [Von Neumann cultural meassurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#von-neumann-cultural-measurements) |
+| Column    | [Von Neumann cultural measurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#von-neumann-cultural-measurements) |
 | --------- | --- |
 | `neumann_cultures` | Neumann cultures |
 | `biggest_neumann_culture` | Neumann biggest culture |
@@ -97,7 +97,7 @@ The following tables show the names of the columns of the csv files (the result 
 
 | Column    | [Event-related measurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#event-related-measurements) |
 | --------- | --- |
-| `alife` | Alife |
+| `alive` | Alive |
 | `foreign` | Foreign |
 | `destroyed_institutions` | Destroyed Institutions |
 | `stateless` | Stateless |
