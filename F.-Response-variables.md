@@ -80,14 +80,14 @@ These response variables are related to events that were executed in the simulat
 
  * **Apostates**: Number of agents that abandon their institutions in Apostasy Events
 
- * **Removed institutions**: Number of institutions which traits were removed in full remove content events
+ * **Removed institutions**: Number of institutions of which all traits were removed in Full Remove Content Events
 
- * **Removed traits**: Number of traits that were removed in partial remove content events
+ * **Removed traits**: Number of traits that were removed in Partial Remove Content Events
 
- * **Converted institutions**: Number of institutions which traits were converted in full conversion events
+ * **Converted institutions**: Number of institutions of which all traits were Converted in Full Conversion Events
 
- * **Converted traits**: Number of traits that were converted in partial conversion events
+ * **Converted traits**: Number of traits that were converted in Partial Conversion Events
 
- * **Invaders**: Number of invaders that were interoduced in invasion events
+ * **Invaders**: Number of invaders that were introduced in Invasion Events
 
- * **Casualties**: Number of agents that were killed in genocide events
+ * **Casualties**: Number of agents that were killed in Genocide Events
