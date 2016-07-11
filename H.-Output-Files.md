@@ -68,6 +68,7 @@ The following tables show the names of the columns of the csv files (the result 
 | Column    | [Cultural measurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#cultural-measurements) |
 | --------- | --- |
 | `cultures` | Cultures |
+| `cultures_at_least_3` | Cultures with at least 3 agents |
 | `biggest_culture` | Biggest Culture |
 | `full_sim` | Full similarity |
 | `pos_sim` | Position similarity |
@@ -79,6 +80,7 @@ The following tables show the names of the columns of the csv files (the result 
 | Column    | [Von Neumann cultural measurement](https://github.com/robertour/CulSim/wiki/F.-Response-variables#von-neumann-cultural-measurements) |
 | --------- | --- |
 | `neumann_cultures` | Neumann cultures |
+| `neumann_cultures_at_least_3` | Neumann cultures with at least 3 agents |
 | `biggest_neumann_culture` | Neumann biggest culture |
 | `neumann_full_sim` | Full similarity |
 | `neumann_pos_sim` | Position similarity |
