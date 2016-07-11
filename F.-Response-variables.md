@@ -70,7 +70,7 @@ This set of responses variables is equivalent to the cultural measurements, with
 
 These response variables are related to events that were executed in the simulation (See [D. Events](https://github.com/robertour/CulSim/wiki/D.-Events) for details of event types)
 
- * **Alive**: Amount of alive traits. This is related to genocide events, in which a dead agent is represented by changing all the traits in its cultural vector to a special dead trait
+ * **Alive**: Amount of alive traits. This is related to Decimation events, in which a dead agent is represented by changing all the traits in its cultural vector to a special dead trait
 
  * **Foreign**: Amount of foreign traits. Foreign traits in the population are introduced directly during the settlement or immigration events, and indirectly during institutional conversion events. This measurement shows the dispersion of foreign traits in the population
 
@@ -92,4 +92,4 @@ These response variables are related to events that were executed in the simulat
 
  * **Immigrants**: Number of immigrants that were introduced in Immigration Events
 
- * **Casualties**: Number of agents that were killed in Genocide Events
+ * **Casualties**: Number of agents that were killed in Decimation Events
