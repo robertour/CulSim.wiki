@@ -72,7 +72,7 @@ These response variables are related to events that were executed in the simulat
 
  * **Alive**: Amount of alive traits. This is related to genocide events, in which a dead agent is represented by changing all the traits in its cultural vector to a special dead trait
 
- * **Foreign**: Amount of foreign traits. Foreign traits in the population are introduced directly during the invasion events, and indirectly during institutional conversion events. This measurement shows the dispersion of foreign traits in the population
+ * **Foreign**: Amount of foreign traits. Foreign traits in the population are introduced directly during the settlement or immigration events, and indirectly during institutional conversion events. This measurement shows the dispersion of foreign traits in the population
 
  * **Destroyed institutions**: Number of destroyed institutions caused by Destroy Institution Events
 
@@ -88,6 +88,8 @@ These response variables are related to events that were executed in the simulat
 
  * **Converted traits**: Number of traits that were converted in Partial Conversion Events
 
- * **Invaders**: Number of invaders that were introduced in Invasion Events
+ * **Settlers**: Number of settlers that were introduced in Settlement Events
+
+ * **Immigrants**: Number of immigrants that were introduced in Immigration Events
 
  * **Casualties**: Number of agents that were killed in Genocide Events
