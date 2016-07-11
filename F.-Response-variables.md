@@ -32,11 +32,12 @@ These measurements involve calculations that are made with cultures. Two agents 
 
  * **Cultural similarities**: The current cultures of the simulation can always be compared with the cultures of last saved state of the simulation, either via the Save State Button ![Save State Button](./icons/flag-yellow.png), or by saving them in a file (`File -> Save Simulation State`). There are several ways of comparing two cultural states. 
 
-  * **Position similarity**: First, the average centers of all the cultures in the current and saved simulation states are calculated (and normalized according to the total rows and columns in the world grid). Second, each center of the cultures of the current simulation state is matched with the nearest center in the cultures of the saved simulation state. Third, the inverse difference (i.e. `1 - difference`) between these two centers is added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
+  * **Position similarity**: First, the average centers of all the cultures in the current and saved simulation states are calculated (and normalized according to the total rows and columns in the world grid). Second, each center of the cultures of the *current simulation state* is matched with the center of the culture that proved to be the most similar in terms of Full Similarity (see below) among the cultures of the *saved simulation state*. Third, the inverse difference (i.e. `1 - difference`) between these two centers is added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
-  * **Size similarity**: First, the size (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are calculated (and normalized according to the total agents in the world). Second, each size of the cultures of the current simulation state is matched with the most similar size in the cultures of the saved simulation state. Third, the inverse difference (`1 - difference`) between these two sizes are added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
+  * **Size similarity**: First, the size (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are calculated (and normalized according to the total agents in the world). 
+Second, each size of the cultures of the *current simulation* state is matched with the size of the culture that proved to be the most similar in terms of Full Similarity (see below) among the cultures of the *saved simulation state*. Third, the inverse difference (`1 - difference`) between these two sizes are added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
-  * **Traits similarity**: First, the cultural vectors (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are stored in lists. Second, each cultural vector of the cultures of the current simulation state is matched with the most similar cultural vector (the one that has more traits in common) in the cultures of the saved simulation state. Third, the similarity between these two cultural vectors is calculated and normalized dividing by the number of features that the vectors have, and then added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
+  * **Traits similarity**: First, the cultural vectors (amount of agents that belong to a culture) of all the cultures in the current and saved simulation states are stored in lists. Second, each cultural vector of the cultures of the *current simulation state* is matched with the cultural vector of the culture that proved to be the most similar in terms of Full Similarity (see below) among the cultures of the *saved simulation state*. Third, the similarity between these two cultural vectors is calculated and normalized dividing by the number of features that the vectors have, and then added to the similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
   * **Full similarity**: This similarity measurement combines the previous three into one. First, the position, size and cultural vectors of all the cultures in the current and saved simulation states are calculated. Second, each culture in the current simulation is match with the most similar culture in all these three criteria; this similarity between the three values (position, size  and cultural traits) is calculated by multiplying each individual similarity. Third, the similarity of the match cultures are added to the full similarity. Fourth, the second and third steps are repeated in the other direction, from the saved state to the current state. Fifth, the similarity is normalized dividing by the amount of cultures on both the current and the saved state.
 
@@ -44,19 +45,11 @@ These measurements involve calculations that are made with cultures. Two agents 
 
 This set of responses variables is equivalent to the cultural measurements, with the difference that the definition of "culture" changes: two agents belong to the same **Neumann culture** if they are **von Neumann neighbors** (of the same radius that the simulation uses, See [B. Initial Parameters](https://github.com/robertour/CulSim/wiki/B.-Initial-Parameters)), and they share the same traits in their cultural vector. When the radius is bigger, then the cultures can contain members that are visually apart, but near each other. All the following responses use the same definition as their analogous responses in the previous section:
 
- * **Neumann cultures**
+ * **Neumann cultures**: Number of Neumann cultures in the system.
 
- * **Neumann biggest culture**
+ * **Neumann biggest culture**:  The Neumann culture that contains the most agents.
 
- * **Neumann cultural similarities**
-
-  * **Neumann position similarity**
-
-  * **Neumann size similarity**
-
-  * **Neumann traits similarity**
-
-  * **Neumann full similarity**
+ * **Neumann cultural similarities**: See the **cultural similarities** above and replace cultures by Neumann cultures. The explanation are analogous.
 
 #### Institutional measurements:
 
