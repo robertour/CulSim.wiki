@@ -54,8 +54,9 @@ The `-evs` parameter indicates the events which will be executed in the provided
 | `RF` | Content removal (Full) |
 | `CP` | Conversion (Partial) |
 | `CF` | Conversion (Full) |
-| `I` | Invastion |
-| `G` | Genocide |
+| `S` | Settlement |
+| `I` | Immigration |
+| `G` | Decimation|
 | `P` | Parameter Change Event |
 
 The part after the `@` defines a [distribution for events](https://github.com/robertour/cultural-simulations/wiki/D.-Events) that affect agents or institutions. The table below explains the meaning of each parameter for each distribution (the first parameter identifies the distribution, and the rest its parameters):
@@ -63,7 +64,8 @@ The part after the `@` defines a [distribution for events](https://github.com/ro
 | Parameters| [Distribution](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
 | U,p | (U)niform distribution with probability p |
-| N,row,col,sd | (N)ormal distribution center at (row,col) with standard deviation sd. The center can be chosen randomly by using -1 in the rows and/or columns.  |
+| N,row,col,max,sd | (N)ormal distribution centered at (row,col) with maximum value of max and standard deviation sd. The center can be chosen randomly by using -1 in the rows and/or columns.  |
+| E,row,col,max,p | Normal (E)stimated distribution centered at (row,col) with maximum value of max and proportion p. The center can be chosen randomly by using -1 in the rows and/or columns.  |
 | W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r.  The center can be chosen randomly by using -1 in the rows and/or columns. |
 | R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
 
@@ -79,3 +81,7 @@ For the **Parameter Change Event**, instead of a distribution, the part after th
 | `loyalty` | Agent loyalty |
 | `democracy` | Democracy |
 | `propaganda` | Propaganda |
+
+**Alternatively**, you can create event files with the interface (see [D. Events](https://github.com/robertour/CulSim/wiki/D.-Events)), and use -evs_file to specify the path of the file. An equivalent to the previous command would be:
+
+    ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -r 1  -evs_file path/to/event_file
