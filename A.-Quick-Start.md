@@ -19,11 +19,11 @@
 
  3. **Single Events** can be configured by clicking the **Configure Event Button** ![Configure Event Button](./icons/configure.png). For more details, see the chapter on [Events](./D.-Events).
 
- ![Event Panel](./img/Quick-Starter-EventPanel.png)
+ [[img/Quick-Starter-EventPanel.png]]
 
  4. You can also execute multiple events at the same time by using the **Add Event Button** ![Add Event Button](./icons/go-jump-locationbar.png) to add the selected events to the **Event Set Panel** in the bottom left corner of the interface. 
 
- ![Event Set](./img/Quick-Starter-EventSet.png)
+ [[img/Quick-Starter-EventSet.png]]
 
  5. The **Event Set Panel** also allows you to **Save Composed Events** ![Save Composed Events](./icons/document-open.png), an important feature if you are running big experiments in Batch Mode (See [Batch Mode](./I.-Batch-Mode)). 
 
@@ -48,7 +48,7 @@
 
  7. You can execute more events to see the effects of those particular events on the similarity between initial state and new state.
 
- ![Graph Panel](./img/Quick-Starter-Similarity.png)
+[[img/Quick-Starter-Similarity.png]]
 
  **Compare two events:**
 
