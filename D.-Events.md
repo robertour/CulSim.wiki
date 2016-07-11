@@ -74,6 +74,6 @@ You can create combinations of events with the Add Event Button ![Add Event Butt
 
 ![Event Set](./img/Events-EventSet.png)
 
-The order in which the events are added matters. For example, a genocide after an invasion will kill some of the invaders, but this would not happen if the invasion came after the genocide. It is also possible to add two events of the same type. This is useful, for example to simulate an invasion occurring at two different locations of the grid. You can start a new event set by cleaning the list with the ***Clean Event Set Button*** ![Clean Event Set Button](./icons/edit-clear-list.png).
+The order in which the events are added matters. For example, a decimation after a settlement will kill some of the settlers, but this would not happen if the settlement came after the decimation. It is also possible to add two events of the same type. This is useful, for example to simulate a settlement occurring at two different locations of the grid. You can start a new event set by cleaning the list with the ***Clean Event Set Button*** ![Clean Event Set Button](./icons/edit-clear-list.png).
 
 The composed events can be saved or loaded to files with the ***Save Event Button*** ![Save Event Button](./icons/document-open.png). You can apply the same event to different simulation states or configurations. Moreover, saved events are essential when using [Batch Mode](https://github.com/robertour/CulSim/wiki/I.-Batch-Mode).

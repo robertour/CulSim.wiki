@@ -10,7 +10,7 @@ First, you need to decided which model you would like to use, and then adjust th
 
   * **M2** - *Multilateral social influence without homophily - Experiment 2, Flache & Macy (2011)*: This implementation includes multilateral social influence, such that interactions can occur between multiple agents at the same time instead of in dyadic formation where only two agents can interact with each other at one time (Flache & Macy, 2011). The mechanism is also known as frequency bias (Parisi et. al, 2003; Boyd & Richerson, 1985). This implementation does not consider homophily. **Mutation** and **selection error** are included as in M1.
 
-  * **E3** - *Multilateral social influence with homophily - Experiment 3, Flache & Macy (2011)*: This implementation is equivalent to E2, but also includes homophily as presented in M1.
+  * **M3** - *Multilateral social influence with homophily - Experiment 3, Flache & Macy (2011)*: This implementation is an extension of M2, by including homophily as presented in M1.
 
   * **M4** - *Institutions including homophily Axelrod (1997) - Ulloa et al. (2016)*: This implementation is based on M1, and thus includes **homophily**, **mutation** and **selection error**. It additionally introduces **institutions** as described by Ulloa (2016). An institution can influence agents that belong to it by making them adopt or keep traits that are equivalent to the institution's traits. The table below (taken from the [original publication](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153334#pone-0153334-t002)) presents all rules inherent in the (institutional) model.
 
