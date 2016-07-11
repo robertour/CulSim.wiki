@@ -16,6 +16,8 @@ First, you need to decided which model you would like to use, and then adjust th
 
 ![Initial Parameters](./img/Initial-Table.png)
 
+The parameters of the simulation are organized in four sections in the interface:
+
 * **Controls:**
 
  * **Random initialization**: When selected, the initial traits of the agents' cultural vectors (i.e. the list of cultural traits of each agent) are initialized randomly with a uniform distribution. When not selected, the initial state of the simulation has all agents belonging to one (the same) institution, and all cultural vectors contain exactly the same traits (i.e. agents all belong to the same culture). This provides an interesting baseline to compare effects of events between diverse and not-diverse scenarios. 
@@ -38,15 +40,15 @@ First, you need to decided which model you would like to use, and then adjust th
 
 In terms of results, M1 produces less cultures as the interaction radius increases (Greig, 2012) and it is recommended a value of 1. Flache & Macy (2011) used a radius of 6 for M2 and M3. Ulloa et al. used also a radius of 6. Preliminary results on M4 also indicate that, when democracy and propaganda (see below) are not activated, a smaller radius produce much less cultures, but when (democracy and propaganda) are activated this effect is reduced substantially (don't hesitate in dropping me a line if interested in a collaboration for publishing this result).
 
- * **Features**: Size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music.
+ * **Features**: Size of the cultural vector. Each feature represents a possible dimension of the culture, e.g. music. In M1, the more features the less cultures are obtained (Axelrod, 1997). No studies exist for the other models.
 
- * **Traits**: Number of possible values that a feature can adopt. Each trait represent a possible cultural item for the feature, for example if the feature is music, one possible trait can be rock music, another jazz.
+ * **Traits**: Number of possible values that a feature can adopt. Each trait represent a possible cultural item for the feature, for example if the feature is music, one possible trait can be rock music, another jazz. In M1, the more features the more cultures are obtained (Axelrod, 1997). No further studies exist for the other models, though preliminary results suggests the same effects in M4.
 
 * **Noise**: Sources of perturbation inside the simulation.
 
- * **Mutation**: Probability of a random trait change in the agent's cultural vector after an interaction.
+ * **Mutation**: Probability of a random trait change in the agent's cultural vector after an interaction. M1 is very sensitive to mutation (Klemm, 2003a, 2003b). M2-M4 present different degrees of resistance against mutation (Flache & Macy, 2011; Ulloa, 2016). Values below 0.1 have been studied in literature.
 
- * **Selection Error**: Probability of making a judgement mistake in the selection of the agent with which the interaction will happen.
+ * **Selection Error**: Probability of making a judgement mistake in the selection of the agent with which the interaction will happen.  M3 and M4 are the more stable models against selection error (Flache & Macy, 2011; Ulloa, 2016). Values below 0.1 have been studied in literature.
 
 * **Institutions**: Sets the levels at which institutions can affect agents.
 
