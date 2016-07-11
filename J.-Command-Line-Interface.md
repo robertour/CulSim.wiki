@@ -67,11 +67,11 @@ The part after the `@` defines a [distribution for events](https://github.com/ro
 
 | Parameters| [Distribution](https://github.com/robertour/cultural-simulations/wiki/D.-Events) |
 | --- | --- |
-| U,p | (U)niform distribution with probability p |
-| N,row,col,max,sd | (N)ormal distribution centered at (row,col) with maximum value of max and standard deviation sd. The center can be chosen randomly by using -1 in the rows and/or columns.  |
-| E,row,col,max,p | Normal (E)stimated distribution centered at (row,col) with maximum value of max and proportion p. The center can be chosen randomly by using -1 in the rows and/or columns.  |
-| W,row,col,r | Neumann (not ne(W) man) distribution center at (row,col) with radius r.  The center can be chosen randomly by using -1 in the rows and/or columns. |
-| R,row1,col1,row2,col2| (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
+| `U,p` | (U)niform distribution with probability p |
+| `N,row,col,max,sd` | (N)ormal distribution centered at (row,col) with maximum value of max and standard deviation sd. The center can be chosen randomly by using -1 in the rows and/or columns.  |
+| `E,row,col,max,p` | Normal (E)stimated distribution centered at (row,col) with maximum value of max and proportion p. The center can be chosen randomly by using -1 in the rows and/or columns.  |
+| `W,row,col,r` | Neumann (not ne(W) man) distribution center at (row,col) with radius r.  The center can be chosen randomly by using -1 in the rows and/or columns. |
+| `R,row1,col1,row2,col2` | (R)ectangular distribution with the initial position at (row1,col1), and final position at (row2,col2) |
 
 For the **Parameter Change Event**, instead of a distribution, the part after the `@` defines the parameter that will be affected, and its value. For example `P@iterations,1000` will change the number of iterations to 1000. The following table shows the list of arguments that can be used instead of `iterations`.
 
