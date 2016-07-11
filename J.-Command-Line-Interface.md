@@ -2,7 +2,7 @@ The command line offers the same functionality as the [Batch Mode](https://githu
 
 In order to use the command line, you open a terminal and go to the directory on your computer that contains the `culsim.jar`, a Java executable. You can execute this file directly with `java -jar culsim.jar $ARGS`, but you will also find two executables, `culsim.bat` for Windows and `culsim.sh` for Unix/Linux (and iOS - note that this is not tested). If no arguments (`$ARGS`) are provided, then the Graphical User Interface will appear. As with [Batch Mode](https://github.com/robertour/cultural-simulations/wiki/I.-Batch-Mode), the are two general tests that can be performed with the Command Line:
 
-##### 1. Testing convergence states of simulations (from a csv file):
+## 1. Testing convergence states of simulations (from a csv file):
 
 Here is an example of how to test the convergence state of different simulation configurations in Unix/Linux (for Windows, use `culsim.bat`):
 
@@ -32,7 +32,11 @@ The `-ef` parameter indicates the csv file that contains the configurations of t
 | `DEMOCRACY` | Democracy |
 | `PROPAGANDA` | Propaganda |
 
-##### 2. Testing the effect of an event in simulation sets (from Results Folder):
+## 2. Testing the effect of an event in simulation sets (from Results Folder):
+
+There are two ways of inputting events in the batch mode. One is configuring the event(s) directly in the command line. The other require the use of the interface to, first, define and save the event(s) into a file and, then, use the file to execute the event.
+
+### A. Configuring events directly in the command line
 
 Here is an example of a (composed) event in the simulation, set in Unix/Linux (for Windows, use `culsim.bat`):
 
@@ -82,6 +86,8 @@ For the **Parameter Change Event**, instead of a distribution, the part after th
 | `democracy` | Democracy |
 | `propaganda` | Propaganda |
 
-**Alternatively**, you can create event files with the interface (see [D. Events](https://github.com/robertour/CulSim/wiki/D.-Events)), and use -evs_file to specify the path of the file. An equivalent to the previous command would be:
+### B. Using pre configured file event
+
+Alternatively, you can create event files with the interface (see [D. Events](https://github.com/robertour/CulSim/wiki/D.-Events)), and use -evs_file to specify the path of the file. An equivalent to the previous command would be:
 
     ./culsim.bat -r -id sample_event_experiment -rd ./sample_experiment/ -r 1  -evs_file path/to/event_file
