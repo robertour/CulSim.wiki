@@ -56,18 +56,31 @@ In terms of results, M1 produces less cultures as the interaction radius increas
 
  * **Loyalty**: A value between 0 and 1 that determines the likehood of an agent staying or changing their institution after a successful interaction between agents (alpha prime value in the rule table above). Alpha prime is multiplied by a value that depends on the similarity with the institution, and a beta (1 - alpha) to the similarity with the neighbor's institution. The resulting probability determines whether and agent changes its institution to instead adopt the institution of its neighbor. The effect of loyalty is rather small compared to the influence (Ulloa et al., 2016); this is likely because there is a confounding effect (loyalty depends on the influence).
 
- * **Democracy:** Inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a democratic process. A democratic process is a bottom-up process which consists on an institution changing its trait as a result of a referendum in which multiple agents vote to change a trait, increasing similarity with their institution. The most voted trait is changed in the institution. Democracy by itself has a small effect in cultural diversity but creates more institutions; but it prevents (or has a moderator effect) the explosion of diversity when propaganda is present (Ulloa et al., 2016) 
+ * **Democracy:** Inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a democratic process, **use 0 to turn it off**. A democratic process is a bottom-up process which consists on an institution changing its trait as a result of a referendum in which multiple agents vote to change a trait, increasing similarity with their institution. The most voted trait is changed in the institution. Democracy by itself has a small effect in cultural diversity but creates more institutions; but it prevents (or has a moderator effect) the explosion of diversity when propaganda is present (Ulloa et al., 2016).
 
- * **Propaganda:** Inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a propagandist process. A propagandist process is a top-down process which consists on an institution propagating one of its trait towards the agents that belong to it. The trait (and corresponding feature) is chosen based on the most *conflicting* trait, i.e. the one that produces most dissimilarity between the institution and its agents. Propaganda increases the number of cultures, though can be partially reduced by the presence of democracy (Ulloa et al., 2016) .
+ * **Propaganda:** Inverse frequency ([called period](https://en.wikipedia.org/wiki/Frequency)) of a propagandist process, **use 0 to turn it off**.. A propagandist process is a top-down process which consists on an institution propagating one of its trait towards the agents that belong to it. The trait (and corresponding feature) is chosen based on the most *conflicting* trait, i.e. the one that produces most dissimilarity between the institution and its agents. Propaganda increases the number of cultures, though can be partially reduced by the presence of democracy (Ulloa et al., 2016) .
+
+The following table provides a guideline for parameter setting. It is possible that many other values will provide interesting results (that is the idea of the software), this just is just a set of values that, according to the literature, will very likely produce diversity. 
+
+| Parameter       | M1  | M2      | M3     | M4        | 
+|-----------------|-----|---------|--------|-----------| 
+| Rows            | 10  | 32      | 32     | 32        | 
+| Columns         | 10  | 32      | 32     | 32        | 
+| Radius          | 1   | < 6     | <= 6   | <= 6      | 
+| Features        | 5   | 6       | 6      | 6         | 
+| Traits          | 15  | 14      | 14     | 14        | 
+| Mutation        | 0   | < 0.001 | < 0.01 | < 0.01    | 
+| Selection Error | 0   | < 0.001 | < 0.01 | < 0.01    | 
+| Influence       | n/a | n/a     | n/a    | 0.8-0.82  | 
+| Loyalty         | n/a | n/a     | n/a    | 0.05-0.95 | 
+| Democracy       | n/a | n/a     | n/a    | 1-100     | 
+| Propaganda      | n/a | n/a     | n/a    | 1-100     | 
+
+Finally, there are controls to load and save configuration. Indeed, you will find a preset configuration that fit inside the values of the table for each of the models M1-M4 inside the package.
 
 * **Load and save configurations**: This section at the bottom of the dialog helps to load pre-set configurations, for example which are similar to experiments executed previously in literature, and others that the users can set up and save themselves.
-
- * **Load Preset**: These configurations resemble experiments that have been used in previous literature.
 
  * **Save**: The user can save their own configurations. Saving configuration is important in order to run simulations in batch mode (see [Batch Mode](./I.-Batch-Mode)).
 
  * **Load**: A user can load a previously saved configuration. 
-
-
-
 
