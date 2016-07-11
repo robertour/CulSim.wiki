@@ -27,6 +27,8 @@ Here is a comprehensive list of the simulation response variables and counters.
 These measurements involve calculations that are made with cultures. Two agents belong to the same **culture** when they are adjacent neighbors (immediate top, left, right, bottom neighbors) and when they share the same traits in their cultural vector.
 
  * **Cultures**: Number of cultures in the system. 
+ 
+ * **Cultures with at least 3 agents**: Number of cultures of with three agents or more (N > 2)
 
  * **Biggest culture**: The culture that contains the most agents.
 
@@ -46,6 +48,8 @@ Second, each size of the cultures of the *current simulation* state is matched w
 This set of responses variables is equivalent to the cultural measurements, with the difference that the definition of "culture" changes: two agents belong to the same **Neumann culture** if they are **von Neumann neighbors** (of the same radius that the simulation uses, See [B. Initial Parameters](https://github.com/robertour/CulSim/wiki/B.-Initial-Parameters)), and they share the same traits in their cultural vector. When the radius is bigger, then the cultures can contain members that are visually apart, but near each other. All the following responses use the same definition as their analogous responses in the previous section:
 
  * **Neumann cultures**: Number of Neumann cultures in the system.
+ 
+ * **Neumann cultures with at least 3 agents**: Number of Neumann cultures of with three agents or more (N > 2)
 
  * **Neumann biggest culture**:  The Neumann culture that contains the most agents.
 
