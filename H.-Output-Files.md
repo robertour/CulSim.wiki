@@ -106,6 +106,7 @@ The following tables show the names of the columns of the csv files (the result 
 | `removed_traits` | Removed traits |
 | `converted_institutions` | Converted institutions |
 | `converted_traits` | Converted traits |
-| `invaders` | Invaders |
+| `settlers` | Settlement |
+| `immigrants` | Immigration |
 | `casualties` | Casualties |
 
