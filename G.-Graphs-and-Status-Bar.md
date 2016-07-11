@@ -31,7 +31,7 @@ Starting from the left, initials are provided that refer to response variables. 
 | Initials                  | Response Variable      |
 | ------------------------- | -----------------------|
 | `S`\|`C`                  | (S)aved or (C)urrent state |
-| `E1`\|`E2`\|`E3`\|`INST` | Identifier of the model, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
+| `M1`\|`M2`\|`M3`\|`M4` | Identifier of the model, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters) |
 | `R`\|`S`                   | (R)andom or (S)tatic (non-random) initialization, see [B. Initial Parameters](https://github.com/robertour/cultural-simulations/wiki/B.-Initial-Parameters)
 | `#x#(#)`                  | Rows x Columns (Radius), e.g. 32x32(6) |
 | `F/T`                     | Features / Traits |
@@ -41,8 +41,8 @@ Starting from the left, initials are provided that refer to response variables. 
 | `@ #/#/#                  | Epoch / Generation / Iteration |
 | `E`                       | Energy |
 | `PS`                      | Pixel Similarity |
-| `Cultures:#/#/#=#*#*#`    | Cultures / Biggest culture / Full similarity = Position similarity * Size similarity * Traits similarity |
-| `Neumann's:#/#/#=#*#*#`   | Neumann cultures / Neumann biggest culture / Neumann full similarity = Neumann position similarity * Neumann size similarity * Neumann traits similarity |
+| `Cultures:#/#/#=#*#*#`    | Cultures (Cultures with at least 3 agents) / Biggest culture / Full similarity = Position similarity * Size similarity * Traits similarity |
+| `Neumann's:#/#/#=#*#*#`   | Neumann cultures (Neumann Cultures with at least 3 agents) / Neumann biggest culture / Neumann full similarity = Neumann position similarity * Neumann size similarity * Neumann traits similarity |
 | `Inst.:#/#/#`             | Institutions / Biggest institution / Institution similarity |
 | `Traits: #/#`             | Foreigners / Alife |
 
