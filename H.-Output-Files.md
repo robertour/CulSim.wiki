@@ -108,5 +108,5 @@ The following tables show the names of the columns of the csv files (the result 
 | `converted_traits` | Converted traits |
 | `settlers` | Settlement |
 | `immigrants` | Immigration |
-| `casualties` | Casualties |
+| `casualties` | Decimation |
 
