@@ -34,7 +34,7 @@ The `-ef` parameter indicates the csv file that contains the configurations of t
 
 ## 2. Testing the effect of an event in simulation sets (from Results Folder):
 
-There are two ways of inputting events in the batch mode. One is configuring the event(s) directly in the command line. The other require the use of the interface to, first, define and save the event(s) into a file and, then, use the file to execute the event.
+There are two ways of inputting events in the batch mode. One is configuring the event(s) directly in the command line. The other requires the use of the interface, first, to define and save the event(s) into a file and, then, to use the file to execute the event.
 
 ### A. Configuring events directly in the command line
 
