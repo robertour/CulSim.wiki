@@ -13,7 +13,7 @@
 
 ### Execute Events in the simulation:
 
- 1. Let's continue the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png) again.
+ 1. Let's continue the simulation by clicking the **Play Button** ![Play Button](./icons/media-playback-start.png) again.
 
  2. **Events** can be chosen and set on the left hand side of the interface. You can introduce any of the events by itself as a **Single Event** (see the list below) by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png).
 
@@ -32,7 +32,7 @@
 
  **Restore simulation state:**
 
- 1. Play the simulation by clicking on the **Play Button** ![Play Button](./icons/media-playback-start.png). 
+ 1. Play the simulation by clicking the **Play Button** ![Play Button](./icons/media-playback-start.png). 
 
  2. Save the current state of the simulation by clicking on the **Save State Button** ![Save State](./icons/flag-yellow.png). You can also **save this state as a file** by clicking on `File -> Save Simulation State`.
 
@@ -40,9 +40,9 @@
 
  **Compare Single Event with Initial Saved State:**
 
- 4. Execute the Single Event called **Decimation** by clicking on the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Decimation panel (second-last panel on the left hand side of the interface).
+ 4. Execute the Single Event called **Decimation** by clicking the **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) of the Decimation panel (second-last panel on the left hand side of the interface).
 
- 5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait some iterations. You can now visually see the difference between the **Original Run** (started from the Saved State, without Event) and the **Decimation Run** (started from the Saved State with Decimation Event) in the center **Panels** and the **Graphs** and the **Status Bar**. 
+ 5. Click the **Play Button** ![Play Button](./icons/media-playback-start.png), and wait for some iterations. You can now see the difference between the **Original Run** (started from the Saved State, without Event) and the **Decimation Run** (started from the Saved State with Decimation Event) in the center **Panels** and the **Graphs** and the **Status Bar**. 
 
  6. To compare the difference between the Saved State and the new state at any point following the Event, check the **Status Bar** (the bar at the very bottom of the interface, blue font) for detailed information. You can also for example follow the trend of the green line in the top-right graph titled **Energy** (and the example graphic below). It shows the **Pixel Similarity** of the current to the saved state. For more information on how to read this graph, see [Pixel Similarity](./F.-Response-variables#simulation-measurements). 
 
@@ -54,6 +54,6 @@
 
  8. Go back to your previously saved state, by pressing the **Reload Simulation Button** ![Reload Simulation Button](./icons/edit-undo.png) (or reload a previously saved file with `File -> Load Simulation State`).
 
- 9. Click on a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) for example the one called **Foreigners (Settlement)**.
+ 9. Click a different **Execute Event Button** ![Execute Event Button](./icons/arrow-right.png) for example the one called **Foreigners (Settlement)**.
 
  10. Visually compare the effects that executing **Decimation** and executing **Foreigners (Settlement)** had on the panels and graph outputs. If you notice differences (or want to test statistical differences), you can use the **Batch Mode** (see [Batch Mode](./I.-Batch-Mode).) You can also run bigger experiments in **remote machines** (See **[Command Line Interface](./J.-Command-Line-Interface)**).
