@@ -1,12 +1,12 @@
-The Graphs Panel and Status Bar display values of the responses variables. The Graph Panels show how the normalized response variable progresses over time whereas the Status Bar displays the absolute values of the current and the saved state.
+The Graphs Panel and Status Bar display the values of the response variables. The Graph Panels show how the normalized response variable progresses over time whereas the Status Bar displays the absolute values of the current and the saved state.
 
 #### Graph Panels
 
-There are seven Graph Panels, each of them display up to 3 response variables, represented by 3 different colors: (1) blue, (2) red and (3) green.
+There are seven Graph Panels, each of them displays up to 3 response variables, which are represented by 3 different colors: (1) blue, (2) red and (3) green.
 
 ![Graph Panels](./img/Graphs-graphs.png)
 
-The response variables are always normalized in order to be comparable within the same graph. The following list gives an overview over the graphs with the corresponding response variables that they display; the graph panel is identified by its title above each graph. See [F. Response variables](https://github.com/robertour/CulSim/wiki/F.-Response-variables) for details about each of the response variable
+The response variables are always normalized in order to be comparable within the same graph. The following list gives an overview of the graphs with the corresponding response variables that they display; the graph panel is identified by its title above each graph. See [F. Response variables](https://github.com/robertour/CulSim/wiki/F.-Response-variables) for details about each of the response variable
 
 | Graph Title     | Blue                        | Red                      | Green                      |
 | --------------- |:---------------------------:|:------------------------:|:--------------------------:|
@@ -16,7 +16,7 @@ The response variables are always normalized in order to be comparable within th
 | *Culture's Sim* | Position Similarity         | Size Similarity          | Traits Similarity          |
 | *Neumann's Sim* | Neumann Position Similarity | Neumann Size Similarity  | Neumann Traits Similarity  |
 | *Institutions*  | Institutions                | Biggest Institution      | Institution Similarity     |
-| *Traits*        | Alife                       | Foreign                  |                            |
+| *Traits*        | Alive                       | Foreign                  |                            |
 
 Each graph panel also displays the corresponding normalized values on the top-right (in the same color as the display lines that are associated with them). If you hover over these values, a tooltip text will display the response variable name according to its color.
 
