@@ -4,7 +4,7 @@ When two agents (1) have exactly the same cultural features on the cultural vect
 
 As agents constantly transmit information to each other, do they all end up sharing the same culture? This really depends on the rules that are set up regarding how information is being shared, and the initial starting conditions. For example, ***homophily***, the principle that *like attracks like* has proven to promote cultural diversity. The size of the grid, the size of the cultural vector, the number of traits, and the size of the Neumann neigborhood have proven to be important paramaters that affect the final levels of diversity.
 
-The Cultural Simulator gives the option to modify many of these parameters, plus it gives the possibility to use different rule sets (which represent the models as proposed by different authors: Axelrod (1997), Flache & Macy (2011), Ulloa, Kacperski & Sancho (2016)). 
+The Cultural Simulator gives the option to modify many of these parameters, plus it provides the possibility to use different rule sets (which represent the models as proposed by different authors: Axelrod (1997), Flache & Macy (2011), Ulloa, Kacperski & Sancho (2016)). 
 
 The Cultural Simulator allows for elements such as random changes in the cultural vectors (**mutation**), errors in the selection of similar agents (**selection error**), simultaneous  influence by several agents (**multilateral social influence**), and a second layer of information that serves as central repositories for group of agents (**institutions**). **Institutions** are able to influence agents indirectly - by preventing social influence (**institutional influence**) -, or directly through top-down and bottom-up processes (**propaganda** and **democracy**).
 
