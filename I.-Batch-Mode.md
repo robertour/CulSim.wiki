@@ -8,7 +8,7 @@ Which is the ("average") final state (measured in any [response variable](https:
 
 ![From Configuration Files (Batch Mode)](./img/BatchMode-ConfFiles.png)
 
-All you need to do is add the configuration files that you want to test with the Add Files button ![Add File](./icons/add_file.png).
+All you need to do is add the configuration files that you want to test with the Add Files button ![Add File](./icons/document-open-data.png).
 
 You should then decide on the number of times you want to repeat the simulation with the Repetitions selector. To be sure, each repetition will initialize the simulation from scratch (e.g. it will randomly choose new initial cultural traits). Once this is ready, you can start the simulation ![Play Button](./icons/media-playback-start.png). This does not resume from the stored state, however, the states of the simulations are stored in the [simulations folder](https://github.com/robertour/CulSim/wiki/H.-Output-Files). If you wish, you can resume these states by indicating the corresponding Results Folder in the From Results Folder tab.
 
