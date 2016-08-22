@@ -20,7 +20,7 @@ Let's assume that you would like to test the effect (measured in any [response v
 
 The input will be a [result folder](./icons/document-open-folder.png). Usually the selected folder will be the one generated with the first tab (From Configuration Files). This results folder contains the final states of the simulations that will be tested against a particular singular or composed [event] that was previously stored in the main interface (See [4. Events](https://github.com/robertour/cultural-simulations/wiki/D.-Events)). 
 
-In order to select the events, you load the saved file with the Load Button ![Load Button](./icons/load-button.png).
+In order to select the events, you load the saved file with the Load Button ![Load Button](./icons/document-open-data.png).
 
 You then decide on the number of times you want to **repeat the event** in each simulation state. You do this with the Event Repetitions selector. 
 *Note that the event will be executed in each simulation state, so if you previously ran 10 repetitions from the Configuration Files tab, and now you are repeating an event 10 times, you will be executing 100 simulations.* 
